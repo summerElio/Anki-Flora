@@ -1,0 +1,11202 @@
+{
+ "deprecate": {
+  "options": [
+   "反对、抨击、轻视、声明不赞成",
+   "恰好相合、时间巧合、意见一致",
+   "侵入、侵占、侵犯、侵蚀、蚕食",
+   "衬托、阻止、挡开、挫败、贴箔于"
+  ],
+  "kind": "单词",
+  "frames": [
+   "deprecate the practice of doing 某事"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "expand": {
+  "options": [
+   "使扩大、展开、膨胀",
+   "为项目提供资金保障",
+   "证明合法、整理版面",
+   "使丧失正常活动能力"
+  ],
+  "kind": "单词",
+  "frames": [
+   "expand when heated"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "corrode": {
+  "options": [
+   "腐蚀、侵蚀",
+   "灌输、教导",
+   "遵守、坚持",
+   "延长、拖延"
+  ],
+  "kind": "单词",
+  "frames": [
+   "corrode metal pipes"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "compassionate": {
+  "options": [
+   "同情的",
+   "即席的",
+   "多种多样的",
+   "辩证的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "on compassionate grounds"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "appraisal": {
+  "options": [
+   "评价、估价、估计",
+   "解毒药、矫正方法",
+   "类比、类推、类似",
+   "竞争、对抗、竞赛"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a realistic appraisal of 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "ingenuous": {
+  "options": [
+   "天真的、坦白的、正直的、朴实的",
+   "无私的、公正的、冷漠的、廉洁的",
+   "根深蒂固的、彻头彻尾的、生染的",
+   "怀疑的、怀疑论的、习惯怀疑的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an ingenuous smile"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "enshrine": {
+  "options": [
+   "把某事正式写入法律",
+   "(努力)取得、获得",
+   "引渡、获取…的引渡",
+   "设法做到、巧妙安排"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be enshrined in law"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "preoccupied": {
+  "options": [
+   "全神贯注的、心事重重的、被先占的",
+   "含糊其辞的、不明确的、模棱两可的",
+   "务实的、实事求是的、实用主义观点的",
+   "羞怯的、缺乏自信的、谦虚谨慎的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be preoccupied with 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "redundant": {
+  "options": [
+   "因岗位裁撤而失业的、多余的",
+   "可能的、想得到的、可想像的",
+   "矛盾的、诡论的、似非而是的",
+   "神秘的、高深莫测的、谜一般的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be made redundant"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "decorous": {
+  "options": [
+   "有礼貌的、高雅的、端正的",
+   "性质的、质量的、定性的",
+   "自我中心的、利己主义的",
+   "怀疑的、靠不住的、不确定的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "decorous behaviour"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "inhibit": {
+  "options": [
+   "抑制、约束、起抑制作用",
+   "唆使、煽动、教唆、怂恿",
+   "减少、降低、贬低、轻视",
+   "订阅、订购、申请、预订"
+  ],
+  "kind": "单词",
+  "frames": [
+   "inhibit growth"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "initiative": {
+  "options": [
+   "行动、主动性",
+   "敏锐、精明",
+   "某个方面、侧面",
+   "特立独行的人"
+  ],
+  "kind": "单词",
+  "frames": [
+   "show initiative"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "outstrip": {
+  "options": [
+   "胜过、超过",
+   "模仿、摹拟",
+   "遵守、坚持",
+   "演绎、推断"
+  ],
+  "kind": "单词",
+  "frames": [
+   "outstrip demand"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "by virtue of": {
+  "options": [
+   "凭借、由于",
+   "完全不可能",
+   "濒临、即将",
+   "从长远来看"
+  ],
+  "kind": "PP 介词短语",
+  "frames": [
+   "by virtue of 某种身份或条件"
+  ],
+  "pos": [
+   "prep. phr. PP 介词短语"
+  ],
+  "grammar": "by 表示凭借的依据，of 引出产生资格或结果的条件。多用于正式语境。"
+ },
+ "arbitrate": {
+  "options": [
+   "仲裁、公断",
+   "唤起、引起",
+   "屈服、投降",
+   "激励、煽动"
+  ],
+  "kind": "单词",
+  "frames": [
+   "arbitrate a dispute"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "do away with": {
+  "options": [
+   "废除、取消",
+   "执行、开展",
+   "把承诺落实",
+   "不加理会"
+  ],
+  "kind": "PV 短语动词",
+  "frames": [
+   "do away with 某项制度"
+  ],
+  "pos": [
+   "phr. v. PV 短语动词"
+  ],
+  "grammar": "away 是小品词，with 是介词。整个表达表示彻底取消，宾语放在 with 后。"
+ },
+ "incendiary": {
+  "options": [
+   "煽动性的、易激起冲突的",
+   "逃亡的、无常的、易变的",
+   "自治的、自主的、自发的",
+   "并行的、间接的、附带的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "incendiary remarks"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "nonchalant": {
+  "options": [
+   "冷淡的、漠不关心的",
+   "公正的、没有偏见的",
+   "不对称的、非对称的",
+   "间接的、基于旁证的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a nonchalant shrug"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "juxtapose": {
+  "options": [
+   "并列、并置",
+   "散布、传播",
+   "延长、扩大",
+   "演绎、推断"
+  ],
+  "kind": "单词",
+  "frames": [
+   "juxtapose 甲 with 乙"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "amnesty": {
+  "options": [
+   "赦免、大赦",
+   "驱逐、开除",
+   "推论、推断",
+   "所承诺之事"
+  ],
+  "kind": "单词",
+  "frames": [
+   "grant an amnesty to 某人"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "conversant": {
+  "options": [
+   "熟悉的、精通的、亲近的",
+   "冲动的、猛烈的、鲁莽的",
+   "令人费解的、深不可测的",
+   "无法穿透的、难以理解的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be conversant with 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "evoke": {
+  "options": [
+   "唤起、引起",
+   "强调、着重",
+   "反对、谴责",
+   "辨别、区分"
+  ],
+  "kind": "单词",
+  "frames": [
+   "evoke sympathy"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "harass": {
+  "options": [
+   "使烦恼、折磨、骚扰\"",
+   "充实、使丰富、使富裕",
+   "使合法、赋予合法权利",
+   "即席创作、临时凑成"
+  ],
+  "kind": "单词",
+  "frames": [
+   "harass 某人 at work"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "eliminate": {
+  "options": [
+   "消灭、消除、淘汰",
+   "避免、防止、转移",
+   "合作、勾结、通敌",
+   "调解、斡旋、居中"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be eliminated in the first round"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "intrigue": {
+  "options": [
+   "阴谋、诡计、复杂的事、私通",
+   "本国话、方言、土语、民间风格",
+   "假设、假定、假说、猜想",
+   "不和、争执、封地、世仇"
+  ],
+  "kind": "单词",
+  "frames": [
+   "political intrigue"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "prohibitive": {
+  "options": [
+   "禁止的、抑制的、令人望而却步的",
+   "羞怯的、缺乏自信的、谦虚谨慎的",
+   "一致的、协调的、相符的、相容的",
+   "天真的、坦白的、正直的、朴实的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "prohibitive costs"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "confront": {
+  "options": [
+   "使面对、面临",
+   "回避、躲避\"",
+   "彻底检修、赶上",
+   "阐明、使…清楚"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be confronted with 某个问题"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "dispensable": {
+  "options": [
+   "可有可无的、非必要的",
+   "决定性的、至关重要的",
+   "性质的、质量的、定性的",
+   "要价过高的、过分的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be considered dispensable"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "at odds with": {
+  "options": [
+   "与某事不一致",
+   "凭借、由于",
+   "濒临、即将",
+   "从长远来看"
+  ],
+  "kind": "PP 介词短语",
+  "frames": [
+   "be at odds with 某人或某事"
+  ],
+  "pos": [
+   "prep. phr. PP 介词短语"
+  ],
+  "grammar": "at 表示所处状态，with 引出与之相冲突的另一方。odds 保持复数。"
+ },
+ "lateral": {
+  "options": [
+   "侧面的、旁边的",
+   "倒霉的、不幸的",
+   "谨慎的、小心的",
+   "必需的、必要的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "lateral support"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "relinquish": {
+  "options": [
+   "放弃、放手、让渡",
+   "恶化、加重、加剧",
+   "推翻、不顾、践踏",
+   "达到、获得、完成"
+  ],
+  "kind": "单词",
+  "frames": [
+   "relinquish control of 某物"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "instil": {
+  "options": [
+   "滴注、逐渐灌输、逐步培养",
+   "声讨、极力谴责、给…判刑",
+   "建立、确立、安置、使定居",
+   "订阅、订购、申请、预订"
+  ],
+  "kind": "单词",
+  "frames": [
+   "instil confidence in 某人"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "amass": {
+  "options": [
+   "积聚、积累",
+   "延长、拖延",
+   "怂恿、引诱",
+   "丧失、失去"
+  ],
+  "kind": "单词",
+  "frames": [
+   "amass a fortune"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "stipulate": {
+  "options": [
+   "规定、明确要求、讲定、约定",
+   "把…合并、纳入、包含、吸收",
+   "查明、精确地找到、准确描述",
+   "逐步增长或发展、逐步升级"
+  ],
+  "kind": "单词",
+  "frames": [
+   "stipulate that ＋ 从句"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "repatriate": {
+  "options": [
+   "把遣返回国、归国",
+   "歪曲、弄歪、曲解",
+   "预报、预测、预示",
+   "使无效、使无价值"
+  ],
+  "kind": "单词",
+  "frames": [
+   "repatriate prisoners of war"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "concrete": {
+  "options": [
+   "混凝土",
+   "倾向",
+   "病理学",
+   "语义学"
+  ],
+  "kind": "单词",
+  "frames": [
+   "reinforced concrete"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "momentous": {
+  "options": [
+   "重要的、重大的",
+   "腐败的、贪污的",
+   "谨慎的、小心的",
+   "潜在的、根本的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a momentous decision"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "inadvertent": {
+  "options": [
+   "无意的、疏忽造成的",
+   "法律规定的、既定的",
+   "零星发生的、间歇的",
+   "司法鉴定的、法医的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an inadvertent error"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "illustrious": {
+  "options": [
+   "著名的、杰出的、辉煌的",
+   "互补的、补充的、补足的",
+   "煽动性的、易激起冲突的",
+   "绝对可靠的、不会出错的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an illustrious career"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "reinstate": {
+  "options": [
+   "使恢复、使复原",
+   "回避、躲避\"",
+   "使隔离、使孤立",
+   "报复、反击、复仇"
+  ],
+  "kind": "单词",
+  "frames": [
+   "reinstate a policy"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "asymmetric": {
+  "options": [
+   "不对称的、非对称的",
+   "分离的、不相关联的",
+   "间接的、基于旁证的",
+   "冷淡的、漠不关心的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an asymmetric configuration"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "circumstantial": {
+  "options": [
+   "间接的、基于旁证的",
+   "谨慎的、思虑两全的",
+   "分离的、不相关联的",
+   "敏感的、易受影响的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "circumstantial evidence"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "expedient": {
+  "options": [
+   "权宜的、利于眼下的",
+   "司法鉴定的、法医的",
+   "认真的、诚心诚意的",
+   "连续不断的、连贯的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "politically expedient"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "disseminate": {
+  "options": [
+   "散布、传播",
+   "演绎、推断",
+   "强取、勒索",
+   "告诫、劝告"
+  ],
+  "kind": "单词",
+  "frames": [
+   "disseminate information"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "draw on": {
+  "options": [
+   "借助、利用",
+   "逐渐接受",
+   "解释原因",
+   "读出言外之意"
+  ],
+  "kind": "动词搭配",
+  "frames": [
+   "draw on 某种经验"
+  ],
+  "pos": [
+   "v. phr. 动词搭配"
+  ],
+  "grammar": "on 是介词，引出可依靠的资源。draw on experience 常指写作或决策时借助经验。"
+ },
+ "backfire": {
+  "options": [
+   "事与愿违、适得其反",
+   "(努力)取得、获得",
+   "即席创作、临时凑成",
+   "再斟满、添加、补充"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a plan backfires"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "meticulous": {
+  "options": [
+   "一丝不苟的、小心翼翼的、拘泥小节的",
+   "可理解的、明了的、仅能用智力了解的",
+   "条理清楚的、连贯的、一致的、协调的",
+   "全神贯注的、心事重重的、被先占的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "meticulous attention to detail"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "breach": {
+  "options": [
+   "破裂、缺口、漏洞",
+   "弃权、节制、戒绝",
+   "评价、估价、估计",
+   "庇护所、避难之处"
+  ],
+  "kind": "单词",
+  "frames": [
+   "heal a breach between 双方"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "influence": {
+  "options": [
+   "影响(力)、作用",
+   "评价、估价、估计",
+   "庇护所、避难之处",
+   "先决条件、前提"
+  ],
+  "kind": "单词",
+  "frames": [
+   "exert influence on 某人"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "substantive": {
+  "options": [
+   "有实质的、大量的、真实的、独立存在的",
+   "务实的、实事求是的、实用主义观点的",
+   "少年的、少年特有的、幼稚的、不成熟的",
+   "猖獗的、肆虐的、泛滥的、蔓生的、疯长的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "substantive talks"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "overhaul": {
+  "options": [
+   "彻底检修、赶上",
+   "阐明、使…清楚",
+   "使恢复、使复原",
+   "报复、反击、复仇"
+  ],
+  "kind": "单词",
+  "frames": [
+   "overhaul an engine"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "collate": {
+  "options": [
+   "对照、核对、整理",
+   "回报、回应、报答",
+   "同意、赞成、答应",
+   "拆除、废除、取消"
+  ],
+  "kind": "单词",
+  "frames": [
+   "collate data"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "didactic": {
+  "options": [
+   "说教的、教诲的",
+   "炫耀的、招摇的",
+   "谨慎的、小心的",
+   "必需的、必要的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a didactic tone"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "replenish": {
+  "options": [
+   "再斟满、添加、补充",
+   "事与愿违、适得其反",
+   "使困惑、使不知所措",
+   "把某事正式写入法律"
+  ],
+  "kind": "单词",
+  "frames": [
+   "replenish supplies"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "mortality": {
+  "options": [
+   "死亡率",
+   "边缘",
+   "混凝土",
+   "忠诚"
+  ],
+  "kind": "单词",
+  "frames": [
+   "infant mortality"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "vindicate": {
+  "options": [
+   "为辩白、证明正确",
+   "合作、勾结、通敌",
+   "歪曲、弄歪、曲解",
+   "委托、交付、托付"
+  ],
+  "kind": "单词",
+  "frames": [
+   "vindicate a decision"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "presumption": {
+  "options": [
+   "推定、未经证实的假设",
+   "行话、行业术语、黑话",
+   "福利、愉快、便利设施",
+   "思想感情、情操、情绪"
+  ],
+  "kind": "单词",
+  "frames": [
+   "the presumption of innocence"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "ultimatum": {
+  "options": [
+   "最后通牒、最后结论",
+   "成分、选民、委托人",
+   "庇护所、避难之处",
+   "个人特有的语言习惯"
+  ],
+  "kind": "单词",
+  "frames": [
+   "issue an ultimatum"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "follow through on": {
+  "options": [
+   "把承诺落实",
+   "遭遇阻力",
+   "拒绝提议",
+   "达到预期"
+  ],
+  "kind": "PV 短语动词",
+  "frames": [
+   "follow through on 某项承诺"
+  ],
+  "pos": [
+   "phr. v. PV 短语动词"
+  ],
+  "grammar": "through 是小品词，强调做到底。on 是介词，引出先前承诺的事。"
+ },
+ "wear off": {
+  "options": [
+   "效果逐渐消退",
+   "废除、取消",
+   "占用时间或空间",
+   "做坏事而未受惩罚"
+  ],
+  "kind": "PV 短语动词",
+  "frames": [
+   "某种效果 wear off"
+  ],
+  "pos": [
+   "phr. v. PV 短语动词"
+  ],
+  "grammar": "off 是小品词，表示效果渐渐离去。此处不及物，主语是药效或感受。"
+ },
+ "potent": {
+  "options": [
+   "有力的、有效的",
+   "光辉的、华丽的",
+   "端庄的、严肃的",
+   "机密的、信任的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a potent incentive"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "narrative": {
+  "options": [
+   "故事、叙述",
+   "刺激、促进",
+   "实现、完成",
+   "感觉、知觉"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a narrative structure"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "sprawl": {
+  "options": [
+   "伸开四肢坐、卧或倒下、杂乱无序地延伸",
+   "说明、举例说明、阐明、给…作插图说明",
+   "拒绝、否定、批判、与…断绝关系、拒付",
+   "淹没、泛滥、使不胜负荷、使应接不暇"
+  ],
+  "kind": "单词",
+  "frames": [
+   "sprawl across 某地"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "turn down": {
+  "options": [
+   "拒绝提议",
+   "严厉打击",
+   "不加理会",
+   "单独挑出"
+  ],
+  "kind": "PV 短语动词",
+  "frames": [
+   "turn down 某项邀请"
+  ],
+  "pos": [
+   "phr. v. PV 短语动词"
+  ],
+  "grammar": "down 是小品词，代词放中间，如 turn it down。若宾语是音量，则表示调低。"
+ },
+ "pertinent": {
+  "options": [
+   "直接相关的、切题的",
+   "公正的、没有偏见的",
+   "疑问的、表示提问的",
+   "能传导电的、导电的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be pertinent to 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "illustrate": {
+  "options": [
+   "说明、举例说明、阐明、给…作插图说明",
+   "控制、支配、占优势、在…中占主要地位",
+   "伸开四肢坐、卧或倒下、杂乱无序地延伸",
+   "使年轻、使更新、使恢复精神、使复原"
+  ],
+  "kind": "单词",
+  "frames": [
+   "illustrate a point"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "mandate": {
+  "options": [
+   "正式授权、委托",
+   "先决条件、前提",
+   "失望、幻想破灭",
+   "弃权、节制、戒绝"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a mandate to do 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "semantics": {
+  "options": [
+   "语义学",
+   "死亡率",
+   "小瀑布",
+   "病理学"
+  ],
+  "kind": "单词",
+  "frames": [
+   "the semantics of 某表达"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "extradite": {
+  "options": [
+   "引渡、获取…的引渡",
+   "把某事正式写入法律",
+   "再斟满、添加、补充",
+   "达到、获得、完成"
+  ],
+  "kind": "单词",
+  "frames": [
+   "extradite 某人 to 某地"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "decry": {
+  "options": [
+   "反对、谴责",
+   "迫使、约束",
+   "推迟、延期",
+   "化装、伪装"
+  ],
+  "kind": "单词",
+  "frames": [
+   "decry the use of violence"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "casualty": {
+  "options": [
+   "伤亡、伤亡者、损失的东西、伤亡事故",
+   "偶然性、可能性、意外事件、附带事件",
+   "用言语表达、讲话、话语、言语、言论",
+   "敌意、敌对、对抗、抵制、反对、否决"
+  ],
+  "kind": "单词",
+  "frames": [
+   "reduce road casualties"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "coincide": {
+  "options": [
+   "恰好相合、时间巧合、意见一致",
+   "预期、预料、期望、先于…行动",
+   "应付、处理、操纵、控制、影响",
+   "召集、对…进行点名、使振作"
+  ],
+  "kind": "单词",
+  "frames": [
+   "coincide with 某人的利益"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "emphasize": {
+  "options": [
+   "强调、着重",
+   "代替、取代",
+   "背离、偏离",
+   "屈服、投降"
+  ],
+  "kind": "单词",
+  "frames": [
+   "emphasize the importance of 某事"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "confidential": {
+  "options": [
+   "机密的、信任的",
+   "凶恶的、残暴的",
+   "温和的、适度的",
+   "破旧的、衰老的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "keep information confidential"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "eccentric": {
+  "options": [
+   "古怪的、反常的",
+   "荒谬的、荒唐的",
+   "灵巧的、熟练的",
+   "不利的、有害的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "eccentric behaviour"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "evade": {
+  "options": [
+   "回避、躲避\"",
+   "灌输、教导",
+   "隔离、分开",
+   "强调、着重"
+  ],
+  "kind": "单词",
+  "frames": [
+   "evade a question"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "chronological": {
+  "options": [
+   "按时间顺序的",
+   "初步的、基本的",
+   "有力的、有效的",
+   "独裁的、专制的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "in chronological order"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "scrupulous": {
+  "options": [
+   "一丝不苟的、严谨的",
+   "敏感的、易受影响的",
+   "疑问的、表示提问的",
+   "司法鉴定的、法医的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be scrupulous about doing 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "inferential": {
+  "options": [
+   "可推断的、推理的",
+   "潜在的、根本的",
+   "零星发生的、间歇的",
+   "能传导电的、导电的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "inferential reasoning"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "demoralize": {
+  "options": [
+   "使道德败坏、使堕落、使士气低落",
+   "谴责、悲悼、哀叹、对…深感遗憾",
+   "预期、预料、期望、先于…行动",
+   "把…合并、纳入、包含、吸收"
+  ],
+  "kind": "单词",
+  "frames": [
+   "demoralize the enemy"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "deviate": {
+  "options": [
+   "背离、偏离",
+   "告诫、劝告",
+   "强取、勒索",
+   "扣除、减去"
+  ],
+  "kind": "单词",
+  "frames": [
+   "deviate from the script"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "unravel": {
+  "options": [
+   "解开、阐明、解决、拆散",
+   "传送、运送、表达、传递",
+   "拥抱、信奉、皈依、包含",
+   "平息、减弱、沉淀、坐下"
+  ],
+  "kind": "单词",
+  "frames": [
+   "unravel a mystery"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "statutory": {
+  "options": [
+   "法定的、法令的、可依法惩处的",
+   "神秘的、高深莫测的、谜一般的",
+   "肯定的、独断的、坚定而自信的",
+   "矛盾的、诡论的、似非而是的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a statutory requirement"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "entice": {
+  "options": [
+   "怂恿、引诱",
+   "迫使、约束",
+   "代替、取代",
+   "轮流、交替"
+  ],
+  "kind": "单词",
+  "frames": [
+   "entice 某人 to do 某事"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "resignation": {
+  "options": [
+   "辞职、放弃、辞职书、顺从",
+   "假设、假定、假说、猜想",
+   "阴谋、诡计、复杂的事、私通",
+   "诈骗罪、骗子、伪劣品、冒牌货"
+  ],
+  "kind": "单词",
+  "frames": [
+   "submit a resignation"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "instigate": {
+  "options": [
+   "唆使、煽动、教唆、怂恿",
+   "赔偿、保护、使免于受罚",
+   "想出、构想、设想、怀孕",
+   "消散、消失、浪费、挥霍"
+  ],
+  "kind": "单词",
+  "frames": [
+   "instigate unrest"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "underlying": {
+  "options": [
+   "潜在的、根本的",
+   "初步的、基本的",
+   "必需的、必要的",
+   "古怪的、反常的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "the underlying cause"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "demure": {
+  "options": [
+   "端庄的、严肃的",
+   "潜在的、根本的",
+   "谨慎的、小心的",
+   "炫耀的、招摇的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a demure smile"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "ambiguous": {
+  "options": [
+   "含糊其辞的、不明确的、模棱两可的",
+   "脆弱的、虚弱的、易碎的、易受伤害的",
+   "谬误的、骗人的、靠不住的、不合理的",
+   "天真的、坦白的、正直的、朴实的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an ambiguous statement"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "legislate": {
+  "options": [
+   "立法",
+   "屈尊",
+   "劝告",
+   "丧失、失去"
+  ],
+  "kind": "单词",
+  "frames": [
+   "legislate against 某事"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "reiterate": {
+  "options": [
+   "重复、反复、反复地说、重申",
+   "规定、明确要求、讲定、约定",
+   "把…合并、纳入、包含、吸收",
+   "反对、抨击、轻视、声明不赞成"
+  ],
+  "kind": "单词",
+  "frames": [
+   "reiterate a point"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "decrepit": {
+  "options": [
+   "破旧的、衰老的",
+   "侧面的、旁边的",
+   "懒惰的、无痛的",
+   "谨慎的、小心的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a decrepit building"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "consortium": {
+  "options": [
+   "财团、联合、合伙",
+   "破裂、缺口、漏洞",
+   "节制、清醒、冷静",
+   "鼓励、激励、动机"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a consortium of banks"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "incisive": {
+  "options": [
+   "深刻的、敏锐的、锋利的",
+   "自负的、狂想的、逞能的",
+   "逃亡的、无常的、易变的",
+   "著名的、杰出的、辉煌的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an incisive analysis"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "entail": {
+  "options": [
+   "牵涉、需要",
+   "阻碍、妨碍",
+   "背离、偏离",
+   "丧失、失去"
+  ],
+  "kind": "单词",
+  "frames": [
+   "entail doing 某事"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "fugitive": {
+  "options": [
+   "逃亡的、无常的、易变的",
+   "无法穿透的、难以理解的",
+   "自治的、自主的、自发的",
+   "熟悉的、精通的、亲近的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a fugitive slave"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "mire": {
+  "options": [
+   "泥潭、泥沼",
+   "故事、叙述",
+   "刺激、促进",
+   "回弹、弹性"
+  ],
+  "kind": "单词",
+  "frames": [
+   "get stuck in the mire"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "precarious": {
+  "options": [
+   "不安全的、充满危险的、不牢靠的、不稳固的",
+   "猖獗的、肆虐的、泛滥的、蔓生的、疯长的",
+   "务实的、实事求是的、实用主义观点的",
+   "谦逊的、不装腔作势的、不出风头的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "in a precarious position"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "supersede": {
+  "options": [
+   "代替、取代",
+   "扣除、减去",
+   "保持、维持",
+   "模仿、摹拟"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be superseded by 某物"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "retaliate": {
+  "options": [
+   "报复、反击、复仇",
+   "妨碍、阻碍、牵制",
+   "列举、枚举、计算",
+   "增加、提高、扩大"
+  ],
+  "kind": "单词",
+  "frames": [
+   "retaliate against 某人"
+  ],
+  "pos": [
+   "vi. 不及物动词"
+  ],
+  "grammar": ""
+ },
+ "corrupt": {
+  "options": [
+   "腐败的、贪污的",
+   "荒谬的、荒唐的",
+   "温和的、适度的",
+   "可推断的、推理的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a corrupt official"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "liaise": {
+  "options": [
+   "做联络人、联络、联系",
+   "把某事正式写入法律",
+   "受引力作用、被吸引",
+   "充实、使丰富、使富裕"
+  ],
+  "kind": "单词",
+  "frames": [
+   "liaise with 某人"
+  ],
+  "pos": [
+   "vi. 不及物动词"
+  ],
+  "grammar": ""
+ },
+ "unabated": {
+  "options": [
+   "丝毫未减的",
+   "无处不在的",
+   "多种多样的",
+   "难以置信的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "continue unabated"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "muster": {
+  "options": [
+   "召集、对…进行点名、使振作",
+   "假定、要求、视…为理所当然",
+   "应付、处理、操纵、控制、影响",
+   "授予(称号、学位等)、协商"
+  ],
+  "kind": "单词",
+  "frames": [
+   "muster troops"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "condescend": {
+  "options": [
+   "屈尊",
+   "立法",
+   "劝告",
+   "认为"
+  ],
+  "kind": "单词",
+  "frames": [
+   "condescend to do 某事"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "extrapolate": {
+  "options": [
+   "外推、推断",
+   "扣除、减去",
+   "背离、偏离",
+   "种植、培养"
+  ],
+  "kind": "单词",
+  "frames": [
+   "extrapolate from existing data"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "incentive": {
+  "options": [
+   "鼓励、激励、动机",
+   "评价、估价、估计",
+   "弃权、节制、戒绝",
+   "节制、清醒、冷静"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an incentive to do 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "diffident": {
+  "options": [
+   "羞怯的、缺乏自信的、谦虚谨慎的",
+   "根深蒂固的、彻头彻尾的、生染的",
+   "天真的、坦白的、正直的、朴实的",
+   "无私的、公正的、冷漠的、廉洁的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a diffident manner"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "elucidate": {
+  "options": [
+   "阐明、使…清楚",
+   "仔细考虑、思考",
+   "默许、勉强同意",
+   "合并、异文合并"
+  ],
+  "kind": "单词",
+  "frames": [
+   "elucidate a point"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "set out to": {
+  "options": [
+   "着手、打算",
+   "执行、开展",
+   "削减用量",
+   "逐步淘汰"
+  ],
+  "kind": "PV 短语动词",
+  "frames": [
+   "set out to do 某事"
+  ],
+  "pos": [
+   "phr. v. PV 短语动词"
+  ],
+  "grammar": "out 是小品词，有出发的意味。这里的 to 是不定式标记，后接动词原形。"
+ },
+ "indoctrinate": {
+  "options": [
+   "灌输、教导",
+   "把…归因于",
+   "审查、检查",
+   "激励、煽动"
+  ],
+  "kind": "单词",
+  "frames": [
+   "indoctrinate 某人 with 某种观念"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "pique": {
+  "options": [
+   "激起、引起",
+   "化装、伪装",
+   "废止、废除",
+   "强取、勒索"
+  ],
+  "kind": "单词",
+  "frames": [
+   "pique 某人的好奇心"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "insinuate": {
+  "options": [
+   "暗示、使逐渐而巧妙地取得、使迂回地潜入",
+   "放气、使缩小、紧缩通货、打击、使泄气",
+   "控制、支配、占优势、在…中占主要地位",
+   "说明、举例说明、阐明、给…作插图说明"
+  ],
+  "kind": "单词",
+  "frames": [
+   "insinuate that ＋ 从句"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "acumen": {
+  "options": [
+   "敏锐、精明",
+   "动机、目的",
+   "支流、富人",
+   "推论、推断"
+  ],
+  "kind": "单词",
+  "frames": [
+   "business acumen"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "affluent": {
+  "options": [
+   "支流、富人",
+   "分配、拨给",
+   "故事、叙述",
+   "刺激、促进"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an affluent society"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "enigmatic": {
+  "options": [
+   "神秘的、高深莫测的、谜一般的",
+   "法定的、法令的、可依法惩处的",
+   "因岗位裁撤而失业的、多余的",
+   "怀旧的、回忆往事的、耽于回想"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an enigmatic smile"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "pompous": {
+  "options": [
+   "自负的、夸大的",
+   "有力的、有效的",
+   "重要的、重大的",
+   "腐败的、贪污的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a pompous speech"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "ludicrous": {
+  "options": [
+   "滑稽的、荒唐的",
+   "重要的、重大的",
+   "温和的、适度的",
+   "炫耀的、招摇的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a ludicrous suggestion"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "moderate": {
+  "options": [
+   "温和的、适度的",
+   "灵巧的、熟练的",
+   "有力的、有效的",
+   "谨慎的、小心的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "moderate exercise"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "deadlock": {
+  "options": [
+   "僵局、僵局",
+   "动机、目的",
+   "回弹、弹性",
+   "赦免、大赦"
+  ],
+  "kind": "单词",
+  "frames": [
+   "break the deadlock"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "agitation": {
+  "options": [
+   "摇动、焦虑",
+   "驱逐、开除",
+   "刺激、促进",
+   "动机、目的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "in a state of agitation"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "isolate": {
+  "options": [
+   "使隔离、使孤立",
+   "合并、异文合并",
+   "默许、勉强同意",
+   "跨坐、两腿叉开坐"
+  ],
+  "kind": "单词",
+  "frames": [
+   "isolate 某人 from 外界"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "unbiased": {
+  "options": [
+   "公正的、没有偏见的",
+   "无精打采的、慵懒的",
+   "司法鉴定的、法医的",
+   "连续不断的、连贯的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an unbiased assessment"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "in the long run": {
+  "options": [
+   "从长远来看",
+   "与某事不一致",
+   "完全不可能",
+   "凭借、由于"
+  ],
+  "kind": "PP 介词短语",
+  "frames": [
+   "in the long run, ＋ 句子"
+  ],
+  "pos": [
+   "prep. phr. PP 介词短语"
+  ],
+  "grammar": "in 把判断置于一段较长的时间内。常与 in the short run 对照。"
+ },
+ "inevitable": {
+  "options": [
+   "不可避免的",
+   "难以置信的",
+   "难以克服的",
+   "多种多样的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an inevitable consequence"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "autocratic": {
+  "options": [
+   "独裁的、专制的",
+   "古怪的、反常的",
+   "倒霉的、不幸的",
+   "重要的、重大的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "autocratic rule"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "distort": {
+  "options": [
+   "歪曲、弄歪、曲解",
+   "达到、获得、完成",
+   "放弃、放手、让渡",
+   "避免、防止、转移"
+  ],
+  "kind": "单词",
+  "frames": [
+   "distort the truth"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "live up to": {
+  "options": [
+   "达到预期",
+   "辞去职务",
+   "单独挑出",
+   "归结为"
+  ],
+  "kind": "PV 短语动词",
+  "frames": [
+   "live up to 某种期待"
+  ],
+  "pos": [
+   "phr. v. PV 短语动词"
+  ],
+  "grammar": "up 表示向上达到某个水平，to 是介词，引出衡量标准。"
+ },
+ "advocate": {
+  "options": [
+   "辩护人、倡导者",
+   "失望、幻想破灭",
+   "正式授权、委托",
+   "主题、基本花纹"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an advocate of reform"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "legitimize": {
+  "options": [
+   "使合法、赋予合法权利",
+   "充实、使丰富、使富裕",
+   "把…强加于、征、处以",
+   "坚持、坚决认为、一定要"
+  ],
+  "kind": "单词",
+  "frames": [
+   "legitimize a regime"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "invalidate": {
+  "options": [
+   "使无效、使无价值",
+   "补偿、赔偿、弥补",
+   "使陷于危险、危及",
+   "超越、胜过、优于"
+  ],
+  "kind": "单词",
+  "frames": [
+   "invalidate a contract"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "get away with": {
+  "options": [
+   "做坏事而未受惩罚",
+   "着手、打算",
+   "把承诺落实",
+   "占用时间或空间"
+  ],
+  "kind": "PV 短语动词",
+  "frames": [
+   "get away with doing 某事"
+  ],
+  "pos": [
+   "phr. v. PV 短语动词"
+  ],
+  "grammar": "away 是小品词，with 是介词，后接名词或动名词，说明逃过惩罚的是哪种行为。"
+ },
+ "consecutive": {
+  "options": [
+   "连续不断的、连贯的",
+   "法律规定的、既定的",
+   "零星发生的、间歇的",
+   "疑问的、表示提问的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "three consecutive years"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "compromise": {
+  "options": [
+   "妥协、放弃、危及",
+   "达到、获得、完成",
+   "为辩白、证明正确",
+   "增加、提高、扩大"
+  ],
+  "kind": "单词",
+  "frames": [
+   "compromise on 某个问题"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "subside": {
+  "options": [
+   "平息、减弱、沉淀、坐下",
+   "消散、消失、浪费、挥霍",
+   "坚持、坚决认为、一定要",
+   "想出、构想、设想、怀孕"
+  ],
+  "kind": "单词",
+  "frames": [
+   "the noise subsides"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "itinerary": {
+  "options": [
+   "行程表、旅行路线、旅行计划",
+   "阴谋、诡计、复杂的事、私通",
+   "假定、推测、想像、见解",
+   "诈骗罪、骗子、伪劣品、冒牌货"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a travel itinerary"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "intelligible": {
+  "options": [
+   "可理解的、明了的、仅能用智力了解的",
+   "务实的、实事求是的、实用主义观点的",
+   "条理清楚的、连贯的、一致的、协调的",
+   "谬误的、骗人的、靠不住的、不合理的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be intelligible to 某人"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "supposition": {
+  "options": [
+   "假定、推测、想像、见解",
+   "不和、争执、封地、世仇",
+   "大量、丰富、充足、充裕",
+   "行话、行业术语、黑话"
+  ],
+  "kind": "单词",
+  "frames": [
+   "on the supposition that ＋ 从句"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "in light of": {
+  "options": [
+   "考虑到",
+   "濒临、即将",
+   "凭借、由于",
+   "代替"
+  ],
+  "kind": "PP 介词短语",
+  "frames": [
+   "in light of 某项信息"
+  ],
+  "pos": [
+   "prep. phr. PP 介词短语"
+  ],
+  "grammar": "in 表示置于某种光照下，of 指明帮助判断的依据。英式英语中也常见 in the light of。"
+ },
+ "turmoil": {
+  "options": [
+   "混乱、骚动",
+   "感觉、知觉",
+   "僵局、僵局",
+   "连续、持续"
+  ],
+  "kind": "单词",
+  "frames": [
+   "political turmoil"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "resilience": {
+  "options": [
+   "回弹、弹性",
+   "欺骗、诡计",
+   "驱逐、开除",
+   "忽略、疏忽"
+  ],
+  "kind": "单词",
+  "frames": [
+   "economic resilience"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "feud": {
+  "options": [
+   "不和、争执、封地、世仇",
+   "怀乡病、留恋过去、怀旧",
+   "结构、配置、轮廓、外形",
+   "推动、促进、刺激、推动力"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a long-running feud"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "attain": {
+  "options": [
+   "达到、获得、完成",
+   "调解、斡旋、居中",
+   "同意、赞成、答应",
+   "增加、提高、扩大"
+  ],
+  "kind": "单词",
+  "frames": [
+   "attain a goal"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "plagiarism": {
+  "options": [
+   "剽窃、抄袭、剽窃物",
+   "成分、选民、委托人",
+   "适应、改编、改制物",
+   "最后通牒、最后结论"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be accused of plagiarism"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "vested": {
+  "options": [
+   "法律规定的、既定的",
+   "无形的、难以捉摸的",
+   "敏感的、易受影响的",
+   "零星发生的、间歇的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a vested right"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "capricious": {
+  "options": [
+   "反复无常的、任性的",
+   "冷淡的、漠不关心的",
+   "法律规定的、既定的",
+   "无精打采的、慵懒的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a capricious mood"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "juvenile": {
+  "options": [
+   "少年的、少年特有的、幼稚的、不成熟的",
+   "谬误的、骗人的、靠不住的、不合理的",
+   "可理解的、明了的、仅能用智力了解的",
+   "脆弱的、虚弱的、易碎的、易受伤害的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "the juvenile population"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "diversion": {
+  "options": [
+   "转移注意力的举动",
+   "竞争、对抗、竞赛",
+   "弃权、节制、戒绝",
+   "支持者、拥护者"
+  ],
+  "kind": "单词",
+  "frames": [
+   "create a diversion"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "motive": {
+  "options": [
+   "动机、目的",
+   "僵局、僵局",
+   "赦免、大赦",
+   "所承诺之事"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a motive for murder"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "out of the question": {
+  "options": [
+   "完全不可能",
+   "濒临、即将",
+   "从长远来看",
+   "凭借、由于"
+  ],
+  "kind": "PP 介词短语",
+  "frames": [
+   "某事 be out of the question"
+  ],
+  "pos": [
+   "prep. phr. PP 介词短语"
+  ],
+  "grammar": "out of 表示排除在可商量的范围外。注意保留 the，out of question 有不同用法。"
+ },
+ "establish": {
+  "options": [
+   "建立、确立、安置、使定居",
+   "同时发生、意见相同、一致",
+   "声讨、极力谴责、给…判刑",
+   "消散、消失、浪费、挥霍"
+  ],
+  "kind": "单词",
+  "frames": [
+   "establish a settlement"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "paradoxical": {
+  "options": [
+   "矛盾的、诡论的、似非而是的",
+   "可能的、想得到的、可想像的",
+   "艳丽的、火焰似的、炫耀的",
+   "肯定的、独断的、坚定而自信的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a paradoxical effect"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "adaptation": {
+  "options": [
+   "适应、改编、改制物",
+   "最后通牒、最后结论",
+   "缓刑、试用、试用期",
+   "入职培训、入门指导"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a film adaptation of 某作品"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "expulsion": {
+  "options": [
+   "驱逐、开除",
+   "分配、拨给",
+   "回弹、弹性",
+   "连续、持续"
+  ],
+  "kind": "单词",
+  "frames": [
+   "expulsion from school"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "facet": {
+  "options": [
+   "某个方面、侧面",
+   "直觉、直觉知识",
+   "辩护人、倡导者",
+   "正式授权、委托"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a facet of 某个问题"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "amalgamate": {
+  "options": [
+   "合并、汞齐化、调制汞合金",
+   "坚持、坚决认为、一定要",
+   "猛然抛下、突然发生、加速",
+   "减少、降低、贬低、轻视"
+  ],
+  "kind": "单词",
+  "frames": [
+   "amalgamate with 某机构"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "temperamental": {
+  "options": [
+   "喜怒无常的",
+   "丝毫未减的",
+   "无法弥补的",
+   "无法调和的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a temperamental artist"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "durable": {
+  "options": [
+   "耐用的",
+   "积累的",
+   "类似的",
+   "矛盾的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "durable materials"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "exhaustive": {
+  "options": [
+   "包揽无遗的、彻底的、详尽的",
+   "临时的、权宜之计的、凑合的",
+   "怀疑的、靠不住的、不确定的",
+   "因岗位裁撤而失业的、多余的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an exhaustive list"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "conviction": {
+  "options": [
+   "坚定的信念、确信",
+   "节制、清醒、冷静",
+   "影响(力)、作用",
+   "证词、证言、证据"
+  ],
+  "kind": "单词",
+  "frames": [
+   "speak with conviction"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "susceptible": {
+  "options": [
+   "容易受影响的",
+   "按时间顺序的",
+   "端庄的、严肃的",
+   "邻近的、毗连的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be susceptible to influence"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "reminiscent": {
+  "options": [
+   "怀旧的、回忆往事的、耽于回想",
+   "怀疑的、怀疑论的、习惯怀疑的",
+   "法定的、法令的、可依法惩处的",
+   "敷衍的、马虎的、得过且过的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a reminiscent smile"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "rejuvenate": {
+  "options": [
+   "使年轻、使更新、使恢复精神、使复原",
+   "篡改、干预、损害、削弱、玩弄、贿赂",
+   "系统阐述、明确表达、构想出、规划",
+   "侵犯、侵害、违背、触犯、干涉、干扰"
+  ],
+  "kind": "单词",
+  "frames": [
+   "feel rejuvenated"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "misrepresent": {
+  "options": [
+   "误传、歪曲、曲解",
+   "达到、获得、完成",
+   "繁荣、茂盛、兴旺",
+   "为辩白、证明正确"
+  ],
+  "kind": "单词",
+  "frames": [
+   "misrepresent the facts"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "monotony": {
+  "options": [
+   "单调",
+   "倾向",
+   "特权",
+   "边缘"
+  ],
+  "kind": "单词",
+  "frames": [
+   "break the monotony"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "augment": {
+  "options": [
+   "增加、提高、扩大",
+   "消灭、消除、淘汰",
+   "恶化、加重、加剧",
+   "报复、反击、复仇"
+  ],
+  "kind": "单词",
+  "frames": [
+   "augment your income"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "impromptu": {
+  "options": [
+   "即席的",
+   "矛盾的",
+   "无法调和的",
+   "不可撤回的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an impromptu speech"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "capitalize": {
+  "options": [
+   "利用、把握机会",
+   "使衰弱、使虚弱",
+   "使恢复、使复原",
+   "合并、异文合并"
+  ],
+  "kind": "单词",
+  "frames": [
+   "capitalize on an opportunity"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "obnoxious": {
+  "options": [
+   "非常讨厌的、可憎的",
+   "公正的、没有偏见的",
+   "权宜的、利于眼下的",
+   "连续不断的、连贯的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "obnoxious behaviour"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "perception": {
+  "options": [
+   "感觉、知觉",
+   "平衡、均衡",
+   "推论、推断",
+   "支流、富人"
+  ],
+  "kind": "单词",
+  "frames": [
+   "visual perception"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "embed": {
+  "options": [
+   "栽种、使嵌入、使插入、使深留脑中",
+   "开始、创造、发起、接纳、让…加入",
+   "谴责、悲悼、哀叹、对…深感遗憾",
+   "使道德败坏、使堕落、使士气低落"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be embedded in 某物"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "masquerade": {
+  "options": [
+   "化装、伪装",
+   "延长、拖延",
+   "腐蚀、侵蚀",
+   "超过、胜过"
+  ],
+  "kind": "单词",
+  "frames": [
+   "masquerade as 某人"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "circumspect": {
+  "options": [
+   "谨慎的、小心的",
+   "有力的、有效的",
+   "腐败的、贪污的",
+   "荒谬的、荒唐的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be circumspect about 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "rudimentary": {
+  "options": [
+   "初步的、基本的",
+   "炫耀的、招摇的",
+   "说教的、教诲的",
+   "独裁的、专制的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a rudimentary knowledge of 某学科"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "fragile": {
+  "options": [
+   "脆弱的、虚弱的、易碎的、易受伤害的",
+   "可理解的、明了的、仅能用智力了解的",
+   "务实的、实事求是的、实用主义观点的",
+   "无私的、公正的、冷漠的、廉洁的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "fragile glassware"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "sabotage": {
+  "options": [
+   "破坏活动",
+   "全民公投",
+   "敏锐、精明",
+   "推论、推断"
+  ],
+  "kind": "单词",
+  "frames": [
+   "sabotage peace talks"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "implausible": {
+  "options": [
+   "难以置信的",
+   "喜怒无常的",
+   "难以克服的",
+   "不可避免的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an implausible explanation"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "simulate": {
+  "options": [
+   "模仿、模拟、假装、伪装、扮演",
+   "培养、培育、鼓励、促进、领养",
+   "预期、预料、期望、先于…行动",
+   "应付、处理、操纵、控制、影响"
+  ],
+  "kind": "单词",
+  "frames": [
+   "simulate an interview"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "referendum": {
+  "options": [
+   "全民公投",
+   "死亡率",
+   "刺激、促进",
+   "混凝土"
+  ],
+  "kind": "单词",
+  "frames": [
+   "hold a referendum on 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "paramount": {
+  "options": [
+   "最重要的、首要的",
+   "不对称的、非对称的",
+   "无精打采的、慵懒的",
+   "初步的、基本的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "of paramount importance"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "infallible": {
+  "options": [
+   "绝对可靠的、不会出错的",
+   "令人费解的、深不可测的",
+   "专横的、迫切的、傲慢的",
+   "深刻的、敏锐的、锋利的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an infallible method"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "deft": {
+  "options": [
+   "灵巧的、熟练的",
+   "潜在的、根本的",
+   "炫耀的、招摇的",
+   "腐败的、贪污的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a deft touch"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "dialectical": {
+  "options": [
+   "辩证的",
+   "客观的",
+   "难以克服的",
+   "不可避免的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "dialectical thinking"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "propensity": {
+  "options": [
+   "倾向",
+   "颓废",
+   "理由",
+   "休战"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a propensity to do 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "insurmountable": {
+  "options": [
+   "难以克服的",
+   "无法调和的",
+   "无法弥补的",
+   "喜怒无常的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an insurmountable obstacle"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "exclude": {
+  "options": [
+   "排除、拒绝接纳",
+   "使不安、烦扰",
+   "妥协、放弃、危及",
+   "使困惑、难倒"
+  ],
+  "kind": "单词",
+  "frames": [
+   "exclude evidence"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "collateral": {
+  "options": [
+   "并行的、间接的、附带的",
+   "性质的、质量的、定性的",
+   "专横的、迫切的、傲慢的",
+   "自负的、狂想的、逞能的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "collateral benefits"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "intangible": {
+  "options": [
+   "无形的、难以捉摸的",
+   "无精打采的、慵懒的",
+   "冷淡的、漠不关心的",
+   "公正的、没有偏见的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an intangible quality"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "indolent": {
+  "options": [
+   "懒惰的、无痛的",
+   "侧面的、旁边的",
+   "机密的、信任的",
+   "荒谬的、荒唐的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an indolent lifestyle"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "fraud": {
+  "options": [
+   "诈骗罪、骗子、伪劣品、冒牌货",
+   "阴谋、诡计、复杂的事、私通",
+   "行程表、旅行路线、旅行计划",
+   "假设、假定、假说、猜想"
+  ],
+  "kind": "单词",
+  "frames": [
+   "commit fraud"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "contradictory": {
+  "options": [
+   "矛盾的",
+   "语义的",
+   "学究式的",
+   "即席的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "contradictory statements"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "subscribe": {
+  "options": [
+   "订阅、订购、申请、预订",
+   "想出、构想、设想、怀孕",
+   "剥削、开发、开拓、利用",
+   "消散、消失、浪费、挥霍"
+  ],
+  "kind": "单词",
+  "frames": [
+   "subscribe to a magazine"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "interrogative": {
+  "options": [
+   "疑问的、表示提问的",
+   "无意的、疏忽造成的",
+   "谨慎的、思虑两全的",
+   "认真的、诚心诚意的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an interrogative tone"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "evacuate": {
+  "options": [
+   "撤离、疏散",
+   "保持、维持",
+   "屈服、投降",
+   "超过、胜过"
+  ],
+  "kind": "单词",
+  "frames": [
+   "evacuate 某人 from 某地"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "truce": {
+  "options": [
+   "休战",
+   "单调",
+   "倾向",
+   "忠诚"
+  ],
+  "kind": "单词",
+  "frames": [
+   "declare a truce"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "pathology": {
+  "options": [
+   "病理学",
+   "边缘",
+   "死亡率",
+   "理由"
+  ],
+  "kind": "单词",
+  "frames": [
+   "brain pathology"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "anticipate": {
+  "options": [
+   "预期、预料、期望、先于…行动",
+   "恰好相合、时间巧合、意见一致",
+   "重复、反复、反复地说、重申",
+   "授予(称号、学位等)、协商"
+  ],
+  "kind": "单词",
+  "frames": [
+   "as anticipated"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "contemplate": {
+  "options": [
+   "仔细考虑、思考",
+   "揭幕、首次公开",
+   "合并、异文合并",
+   "使隔离、使孤立"
+  ],
+  "kind": "单词",
+  "frames": [
+   "contemplate doing 某事"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "absurd": {
+  "options": [
+   "荒谬的、荒唐的",
+   "独裁的、专制的",
+   "重要的、重大的",
+   "谨慎的、小心的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an absurd idea"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "conflate": {
+  "options": [
+   "合并、异文合并",
+   "使恢复、使复原",
+   "利用、把握机会",
+   "仔细考虑、思考"
+  ],
+  "kind": "单词",
+  "frames": [
+   "conflate 甲 with 乙"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "adjacent": {
+  "options": [
+   "邻近的、毗连的",
+   "潜在的、根本的",
+   "倒霉的、不幸的",
+   "荒谬的、荒唐的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be adjacent to 某地"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "ethereal": {
+  "options": [
+   "优雅的、轻飘的、缥缈的、超凡的",
+   "禁止的、抑制的、令人望而却步的",
+   "无秩序的、无计划的、组织混乱的",
+   "无私的、公正的、冷漠的、廉洁的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an ethereal voice"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "reaffirm": {
+  "options": [
+   "再肯定、重申、再断言",
+   "充实、使丰富、使富裕",
+   "正式宣布、声明、断言",
+   "唆使、煽动、教唆、怂恿"
+  ],
+  "kind": "单词",
+  "frames": [
+   "reaffirm a commitment to 某事"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "forensic": {
+  "options": [
+   "司法鉴定的、法医的",
+   "法律规定的、既定的",
+   "疑问的、表示提问的",
+   "连续不断的、连贯的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "forensic evidence"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "incapacitate": {
+  "options": [
+   "使丧失正常活动能力",
+   "事与愿违、适得其反",
+   "促进、帮助、使容易",
+   "(努力)取得、获得"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be incapacitated by illness"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "exploit": {
+  "options": [
+   "剥削、开发、开拓、利用",
+   "解开、阐明、解决、拆散",
+   "拥抱、信奉、皈依、包含",
+   "估计、估量、估价、评价"
+  ],
+  "kind": "单词",
+  "frames": [
+   "exploit workers"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "unfathomable": {
+  "options": [
+   "令人费解的、深不可测的",
+   "煽动性的、易激起冲突的",
+   "易弯曲的、柔韧的、灵活的",
+   "自治的、自主的、自发的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "for some unfathomable reason"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "diagnosis": {
+  "options": [
+   "诊断",
+   "傀儡",
+   "颓废",
+   "理由"
+  ],
+  "kind": "单词",
+  "frames": [
+   "make a diagnosis"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "configuration": {
+  "options": [
+   "结构、配置、轮廓、外形",
+   "怀乡病、留恋过去、怀旧",
+   "下属、下级、部属、属下",
+   "思想感情、情操、情绪"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a hardware configuration"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "abdicate": {
+  "options": [
+   "退位、放弃",
+   "遵守、坚持",
+   "种植、培养",
+   "胜过、超过"
+  ],
+  "kind": "单词",
+  "frames": [
+   "abdicate the throne"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "impressionable": {
+  "options": [
+   "敏感的、易受影响的",
+   "一丝不苟的、严谨的",
+   "连续不断的、连贯的",
+   "公正的、没有偏见的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "at an impressionable age"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "convey": {
+  "options": [
+   "传送、运送、表达、传递",
+   "减少、降低、贬低、轻视",
+   "订阅、订购、申请、预订",
+   "抑制、约束、起抑制作用"
+  ],
+  "kind": "单词",
+  "frames": [
+   "convey a message"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "equilibrium": {
+  "options": [
+   "平衡、均衡",
+   "连续、持续",
+   "赦免、大赦",
+   "感觉、知觉"
+  ],
+  "kind": "单词",
+  "frames": [
+   "maintain equilibrium"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "languid": {
+  "options": [
+   "无精打采的、慵懒的",
+   "冷淡的、漠不关心的",
+   "间接的、基于旁证的",
+   "零星发生的、间歇的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a languid wave"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "disillusion": {
+  "options": [
+   "失望、幻想破灭",
+   "支持者、拥护者",
+   "直觉、直觉知识",
+   "碎片、瓦砾堆"
+  ],
+  "kind": "单词",
+  "frames": [
+   "disillusion with politics"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "extend": {
+  "options": [
+   "延长、扩大",
+   "牵涉、需要",
+   "辨别、区分",
+   "轮流、交替"
+  ],
+  "kind": "单词",
+  "frames": [
+   "extend the deadline"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "insist": {
+  "options": [
+   "坚持、坚决认为、一定要",
+   "消散、消失、浪费、挥霍",
+   "赔偿、保护、使免于受罚",
+   "解释、说明、口译、翻译"
+  ],
+  "kind": "单词",
+  "frames": [
+   "insist on doing 某事"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "subversive": {
+  "options": [
+   "破坏性的、从事颠覆的",
+   "著名的、杰出的、辉煌的",
+   "互补的、补充的、补足的",
+   "冲动的、猛烈的、鲁莽的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "subversive activities"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "conductive": {
+  "options": [
+   "能传导电的、导电的",
+   "连续不断的、连贯的",
+   "疑问的、表示提问的",
+   "不对称的、非对称的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "electrically conductive materials"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "justification": {
+  "options": [
+   "理由",
+   "死亡率",
+   "小瀑布",
+   "病理学"
+  ],
+  "kind": "单词",
+  "frames": [
+   "justification for doing 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "forecast": {
+  "options": [
+   "预报、预测、预示",
+   "超越、胜过、优于",
+   "赞颂、赞美、颂扬",
+   "对照、核对、整理"
+  ],
+  "kind": "单词",
+  "frames": [
+   "forecast rain"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "compensate": {
+  "options": [
+   "补偿、赔偿、弥补",
+   "达到、获得、完成",
+   "使无效、使无价值",
+   "为辩白、证明正确"
+  ],
+  "kind": "单词",
+  "frames": [
+   "compensate for 某种不足"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "detest": {
+  "options": [
+   "厌恶、憎恨",
+   "退位、放弃",
+   "怂恿、引诱",
+   "同情、怜悯"
+  ],
+  "kind": "单词",
+  "frames": [
+   "detest doing 某事"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "gravitate": {
+  "options": [
+   "受引力作用、被吸引",
+   "即席创作、临时凑成",
+   "(努力)取得、获得",
+   "预示、成为…的前兆"
+  ],
+  "kind": "单词",
+  "frames": [
+   "gravitate towards 某事物"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "substantiate": {
+  "options": [
+   "证实、证明",
+   "超过、胜过",
+   "化装、伪装",
+   "迫使、约束"
+  ],
+  "kind": "单词",
+  "frames": [
+   "substantiate a claim"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "irreparable": {
+  "options": [
+   "无法弥补的",
+   "沉默寡言的",
+   "多种多样的",
+   "无法回避的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "irreparable damage"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "escalate": {
+  "options": [
+   "逐步增长或发展、逐步升级",
+   "建立、确立、安置、使定居",
+   "声讨、极力谴责、给…判刑",
+   "想出、构想、设想、怀孕"
+  ],
+  "kind": "单词",
+  "frames": [
+   "escalate into conflict"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "impersonate": {
+  "options": [
+   "扮演、模仿、拟人、人格化",
+   "建立、确立、安置、使定居",
+   "同时发生、意见相同、一致",
+   "解开、阐明、解决、拆散"
+  ],
+  "kind": "单词",
+  "frames": [
+   "impersonate a celebrity"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "deplore": {
+  "options": [
+   "谴责、悲悼、哀叹、对…深感遗憾",
+   "开始、创造、发起、接纳、让…加入",
+   "培养、培育、鼓励、促进、领养",
+   "使道德败坏、使堕落、使士气低落"
+  ],
+  "kind": "单词",
+  "frames": [
+   "deplore the use of force"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "rationalize": {
+  "options": [
+   "使……合理化、使……有理化、为……找借口",
+   "说明、举例说明、阐明、给…作插图说明",
+   "侵犯、侵害、违背、触犯、干涉、干扰",
+   "篡改、干预、损害、削弱、玩弄、贿赂"
+  ],
+  "kind": "单词",
+  "frames": [
+   "rationalize 某人的行为"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "neglect": {
+  "options": [
+   "忽略、疏忽",
+   "分配、拨给",
+   "共识、一致",
+   "支流、富人"
+  ],
+  "kind": "单词",
+  "frames": [
+   "neglect 某人的需要"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "sporadic": {
+  "options": [
+   "零星发生的、间歇的",
+   "连续不断的、连贯的",
+   "一丝不苟的、严谨的",
+   "权宜的、利于眼下的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "sporadic outbreaks of violence"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "displace": {
+  "options": [
+   "取代、迫使离开家园、撤职、使失业",
+   "开始、创造、发起、接纳、让…加入",
+   "惩罚、处罚、判罚、使处于不利地位",
+   "栽种、使嵌入、使插入、使深留脑中"
+  ],
+  "kind": "单词",
+  "frames": [
+   "displace traditional methods"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "crack down on": {
+  "options": [
+   "严厉打击",
+   "阻碍发展",
+   "不加理会",
+   "削减用量"
+  ],
+  "kind": "PV 短语动词",
+  "frames": [
+   "crack down on 某种行为"
+  ],
+  "pos": [
+   "phr. v. PV 短语动词"
+  ],
+  "grammar": "down 是小品词，on 是介词，引出执法针对的行为。常见于新闻报道。"
+ },
+ "irrevocable": {
+  "options": [
+   "不可撤回的",
+   "多种多样的",
+   "无法调和的",
+   "过度简化的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an irrevocable decision"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "catastrophic": {
+  "options": [
+   "悲惨的、灾难性的",
+   "不自然的、人为的",
+   "必需的、必要的",
+   "冷淡的、漠不关心的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "catastrophic consequences"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "sobriety": {
+  "options": [
+   "节制、清醒、冷静",
+   "微观世界、缩影",
+   "卫生设备、卫生环境",
+   "最后通牒、最后结论"
+  ],
+  "kind": "单词",
+  "frames": [
+   "maintain sobriety"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "foil": {
+  "options": [
+   "衬托、阻止、挡开、挫败、贴箔于",
+   "使道德败坏、使堕落、使士气低落",
+   "开始、创造、发起、接纳、让…加入",
+   "系统阐述、明确表达、构想出、规划"
+  ],
+  "kind": "单词",
+  "frames": [
+   "foil a plot"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "catalyst": {
+  "options": [
+   "催化剂、造成变化的人或事",
+   "假定、推测、想像、见解",
+   "假设、假定、假说、猜想",
+   "辞职、放弃、辞职书、顺从"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a catalyst for change"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "tamper": {
+  "options": [
+   "篡改、干预、损害、削弱、玩弄、贿赂",
+   "使年轻、使更新、使恢复精神、使复原",
+   "惩罚、处罚、判罚、使处于不利地位",
+   "开始、创造、发起、接纳、让…加入"
+  ],
+  "kind": "单词",
+  "frames": [
+   "tamper with evidence"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "lament": {
+  "options": [
+   "悲痛、哀悼",
+   "腐蚀、侵蚀",
+   "遵守、坚持",
+   "激励、煽动"
+  ],
+  "kind": "单词",
+  "frames": [
+   "lament the loss of 某人"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "proponent": {
+  "options": [
+   "支持者、拥护者",
+   "先决条件、前提",
+   "辩护人、倡导者",
+   "误解、错误想法"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a leading proponent of 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "boil down to": {
+  "options": [
+   "归结为",
+   "削减用量",
+   "单独挑出",
+   "取消"
+  ],
+  "kind": "PV 短语动词",
+  "frames": [
+   "某事 boil down to 某个要点"
+  ],
+  "pos": [
+   "phr. v. PV 短语动词"
+  ],
+  "grammar": "down 是小品词，像把水分煮掉只留下精华。to 是介词，引出核心问题。"
+ },
+ "intuition": {
+  "options": [
+   "直觉、直觉知识",
+   "先决条件、前提",
+   "解毒药、矫正方法",
+   "类比、类推、类似"
+  ],
+  "kind": "单词",
+  "frames": [
+   "trust your intuition"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "boycott": {
+  "options": [
+   "联合抵制、拒绝参加",
+   "促进、帮助、使容易",
+   "即席创作、临时凑成",
+   "恶化、使恼怒、激怒"
+  ],
+  "kind": "单词",
+  "frames": [
+   "boycott an event"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "rivalry": {
+  "options": [
+   "竞争、对抗、竞赛",
+   "影响(力)、作用",
+   "庇护所、避难之处",
+   "财团、联合、合伙"
+  ],
+  "kind": "单词",
+  "frames": [
+   "rivalry between 双方"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "makeshift": {
+  "options": [
+   "临时的、权宜之计的、凑合的",
+   "可能的、想得到的、可想像的",
+   "包揽无遗的、彻底的、详尽的",
+   "怀疑的、怀疑论的、习惯怀疑的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a makeshift shelter"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "avert": {
+  "options": [
+   "避免、防止、转移",
+   "使陷于危险、危及",
+   "放弃、放手、让渡",
+   "跨坐、两腿叉开坐"
+  ],
+  "kind": "单词",
+  "frames": [
+   "avert a crisis"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "read between the lines": {
+  "options": [
+   "读出言外之意",
+   "视为理所当然",
+   "逐渐接受",
+   "解释原因"
+  ],
+  "kind": "动词搭配",
+  "frames": [
+   "read between the lines"
+  ],
+  "pos": [
+   "v. phr. 动词搭配"
+  ],
+  "grammar": "between 是介词，后接 the lines。把没有明说的信息想成藏在行与行之间。"
+ },
+ "figurehead": {
+  "options": [
+   "傀儡",
+   "边缘",
+   "特权",
+   "颓废"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a ceremonial figurehead"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "impetus": {
+  "options": [
+   "推动、促进、刺激、推动力",
+   "结构、配置、轮廓、外形",
+   "行话、行业术语、黑话",
+   "辞职、放弃、辞职书、顺从"
+  ],
+  "kind": "单词",
+  "frames": [
+   "give impetus to 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "enrich": {
+  "options": [
+   "充实、使丰富、使富裕",
+   "正式宣布、声明、断言",
+   "使合法、赋予合法权利",
+   "抄写、誊写、打印、转录"
+  ],
+  "kind": "单词",
+  "frames": [
+   "enrich your life"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "ascribe": {
+  "options": [
+   "把…归因于",
+   "轮流、交替",
+   "并列、并置",
+   "唤起、引起"
+  ],
+  "kind": "单词",
+  "frames": [
+   "ascribe 结果 to 原因"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "flamboyant": {
+  "options": [
+   "艳丽的、火焰似的、炫耀的",
+   "轻率的、鲁莽的、不小心的",
+   "令人费解的、深不可测的",
+   "并行的、间接的、附带的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a flamboyant style"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "jargon": {
+  "options": [
+   "行话、行业术语、黑话",
+   "推定、未经证实的假设",
+   "假定、推测、想像、见解",
+   "假设、假定、假说、猜想"
+  ],
+  "kind": "单词",
+  "frames": [
+   "technical jargon"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "aggravate": {
+  "options": [
+   "恶化、加重、加剧",
+   "补偿、赔偿、弥补",
+   "把遣返回国、归国",
+   "歪曲、弄歪、曲解"
+  ],
+  "kind": "单词",
+  "frames": [
+   "aggravate the situation"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "ascertain": {
+  "options": [
+   "弄清、查明、确定",
+   "补偿、赔偿、弥补",
+   "繁荣、茂盛、兴旺",
+   "对照、核对、整理"
+  ],
+  "kind": "单词",
+  "frames": [
+   "ascertain the cause"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "underwrite": {
+  "options": [
+   "为项目提供资金保障",
+   "即席创作、临时凑成",
+   "把某事正式写入法律",
+   "把…强加于、征、处以"
+  ],
+  "kind": "单词",
+  "frames": [
+   "underwrite the cost of 某事"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "haphazard": {
+  "options": [
+   "无秩序的、无计划的、组织混乱的",
+   "优雅的、轻飘的、缥缈的、超凡的",
+   "天真的、坦白的、正直的、朴实的",
+   "谦逊的、不装腔作势的、不出风头的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a haphazard approach"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "deception": {
+  "options": [
+   "欺骗、诡计",
+   "观念、概念",
+   "动机、目的",
+   "共识、一致"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an act of deception"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "diverse": {
+  "options": [
+   "多种多样的",
+   "不可逆转的",
+   "无法调和的",
+   "难以置信的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a diverse range of 某物"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "integrity": {
+  "options": [
+   "诚实、正直",
+   "推论、推断",
+   "红利、股息",
+   "感觉、知觉"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a person of integrity"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "crucial": {
+  "options": [
+   "决定性的、至关重要的",
+   "无法穿透的、难以理解的",
+   "零星发生的、间歇的",
+   "中立的、无明显特性的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be crucial to 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "enumerate": {
+  "options": [
+   "列举、枚举、计算",
+   "赞颂、赞美、颂扬",
+   "报复、反击、复仇",
+   "合作、勾结、通敌"
+  ],
+  "kind": "单词",
+  "frames": [
+   "enumerate the reasons"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "capitulate": {
+  "options": [
+   "屈服、投降",
+   "化装、伪装",
+   "把…归因于",
+   "激励、煽动"
+  ],
+  "kind": "单词",
+  "frames": [
+   "capitulate to 某人"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "consolidate": {
+  "options": [
+   "巩固",
+   "调查",
+   "劝告",
+   "丧失、失去"
+  ],
+  "kind": "单词",
+  "frames": [
+   "consolidate power"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "prosecute": {
+  "options": [
+   "告发、起诉",
+   "超过、胜过",
+   "外推、推断",
+   "腐蚀、侵蚀"
+  ],
+  "kind": "单词",
+  "frames": [
+   "prosecute 某人 for 某罪"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "censor": {
+  "options": [
+   "审查、检查",
+   "怂恿、引诱",
+   "辨别、区分",
+   "腐蚀、侵蚀"
+  ],
+  "kind": "单词",
+  "frames": [
+   "censor the press"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "diminish": {
+  "options": [
+   "减少、降低、贬低、轻视",
+   "抑制、约束、起抑制作用",
+   "剥削、开发、开拓、利用",
+   "估计、估量、估价、评价"
+  ],
+  "kind": "单词",
+  "frames": [
+   "diminish in importance"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "egocentric": {
+  "options": [
+   "自我中心的、利己主义的",
+   "绝对可靠的、不会出错的",
+   "煽动性的、易激起冲突的",
+   "自治的、自主的、自发的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an egocentric attitude"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "foster": {
+  "options": [
+   "培养、培育、鼓励、促进、领养",
+   "反对、抨击、轻视、声明不赞成",
+   "侵入、侵占、侵犯、侵蚀、蚕食",
+   "模仿、模拟、假装、伪装、扮演"
+  ],
+  "kind": "单词",
+  "frames": [
+   "foster cooperation"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "onomatopoeia": {
+  "options": [
+   "拟声",
+   "边缘",
+   "倾向",
+   "忠诚"
+  ],
+  "kind": "单词",
+  "frames": [
+   "the use of onomatopoeia"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "encroach": {
+  "options": [
+   "侵入、侵占、侵犯、侵蚀、蚕食",
+   "预期、预料、期望、先于…行动",
+   "假定、要求、视…为理所当然",
+   "重复、反复、反复地说、重申"
+  ],
+  "kind": "单词",
+  "frames": [
+   "encroach on 某人的权利"
+  ],
+  "pos": [
+   "vi. 不及物动词"
+  ],
+  "grammar": ""
+ },
+ "dissipate": {
+  "options": [
+   "消散、消失、浪费、挥霍",
+   "赔偿、保护、使免于受罚",
+   "拥抱、信奉、皈依、包含",
+   "估计、估量、估价、评价"
+  ],
+  "kind": "单词",
+  "frames": [
+   "the tension dissipates"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "analogous": {
+  "options": [
+   "类似的",
+   "即席的",
+   "矛盾的",
+   "语义的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be analogous to 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "postulate": {
+  "options": [
+   "假定、要求、视…为理所当然",
+   "查明、精确地找到、准确描述",
+   "召集、对…进行点名、使振作",
+   "猛然抛下、突然发生、加速"
+  ],
+  "kind": "单词",
+  "frames": [
+   "postulate that ＋ 从句"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "ostentatious": {
+  "options": [
+   "炫耀的、招摇的",
+   "必需的、必要的",
+   "自负的、夸大的",
+   "光辉的、华丽的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an ostentatious display of wealth"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "foreshadow": {
+  "options": [
+   "预示、成为…的前兆",
+   "受引力作用、被吸引",
+   "联合抵制、拒绝参加",
+   "充实、使丰富、使富裕"
+  ],
+  "kind": "单词",
+  "frames": [
+   "foreshadow a change"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "unprecedented": {
+  "options": [
+   "空前的、无前例的",
+   "分离的、不相关联的",
+   "温和的、适度的",
+   "滑稽的、荒唐的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "on an unprecedented scale"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "simplistic": {
+  "options": [
+   "过度简化的",
+   "丝毫未减的",
+   "无法弥补的",
+   "难以克服的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a simplistic explanation"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "pedantic": {
+  "options": [
+   "学究式的",
+   "过度简化的",
+   "无法弥补的",
+   "辩证的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a pedantic tone"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "flexible": {
+  "options": [
+   "易弯曲的、柔韧的、灵活的",
+   "好奇的、好问的、爱打听的",
+   "最初的、开始的、词首的",
+   "著名的、杰出的、辉煌的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a flexible approach"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "deflate": {
+  "options": [
+   "放气、使缩小、紧缩通货、打击、使泄气",
+   "伸开四肢坐、卧或倒下、杂乱无序地延伸",
+   "侵犯、侵害、违背、触犯、干涉、干扰",
+   "说明、举例说明、阐明、给…作插图说明"
+  ],
+  "kind": "单词",
+  "frames": [
+   "feel deflated"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "cultivate": {
+  "options": [
+   "种植、培养",
+   "演绎、推断",
+   "反对、谴责",
+   "延长、扩大"
+  ],
+  "kind": "单词",
+  "frames": [
+   "cultivate crops"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "vicinity": {
+  "options": [
+   "附近、邻近、附近地区",
+   "福利、愉快、便利设施",
+   "入职培训、入门指导",
+   "思想感情、情操、情绪"
+  ],
+  "kind": "单词",
+  "frames": [
+   "in the vicinity of 某地"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "cut back on": {
+  "options": [
+   "削减用量",
+   "阻碍发展",
+   "归结为",
+   "执行、开展"
+  ],
+  "kind": "PV 短语动词",
+  "frames": [
+   "cut back on 某项开支"
+  ],
+  "pos": [
+   "phr. v. PV 短语动词"
+  ],
+  "grammar": "back 是小品词，表示幅度回落。on 是介词，引出削减对象。"
+ },
+ "conception": {
+  "options": [
+   "观念、概念",
+   "推论、推断",
+   "实现、完成",
+   "分配、拨给"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a conception of justice"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "discrete": {
+  "options": [
+   "分离的、不相关联的",
+   "冷淡的、漠不关心的",
+   "直接相关的、切题的",
+   "无精打采的、慵懒的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "discrete categories"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "allotment": {
+  "options": [
+   "分配、拨给",
+   "刺激、促进",
+   "推论、推断",
+   "感觉、知觉"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a budget allotment"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "disinterested": {
+  "options": [
+   "无私的、公正的、冷漠的、廉洁的",
+   "根深蒂固的、彻头彻尾的、生染的",
+   "优雅的、轻飘的、缥缈的、超凡的",
+   "良性的、和蔼的、亲切的、吉利的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "disinterested advice"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "benign": {
+  "options": [
+   "良性的、和蔼的、亲切的、吉利的",
+   "根深蒂固的、彻头彻尾的、生染的",
+   "法定的、法令的、可依法惩处的",
+   "怀疑的、怀疑论的、习惯怀疑的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a benign smile"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "tractable": {
+  "options": [
+   "易于管教的、易驾驭的、易处理的、驯良的",
+   "少年的、少年特有的、幼稚的、不成熟的",
+   "猖獗的、肆虐的、泛滥的、蔓生的、疯长的",
+   "条理清楚的、连贯的、一致的、协调的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a tractable problem"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "fusion": {
+  "options": [
+   "融合、熔化、熔接、融合物、核聚变",
+   "用言语表达、讲话、话语、言语、言论",
+   "偶然性、可能性、意外事件、附带事件",
+   "本国话、方言、土语、民间风格"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a fusion of styles"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "altruistic": {
+  "options": [
+   "无私的、为他人着想的",
+   "无意的、疏忽造成的",
+   "非常讨厌的、可憎的",
+   "冲动的、猛烈的、鲁莽的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "altruistic motives"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "deem": {
+  "options": [
+   "认为",
+   "屈尊",
+   "调查",
+   "使模糊"
+  ],
+  "kind": "单词",
+  "frames": [
+   "deem 某事 necessary"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "pinpoint": {
+  "options": [
+   "查明、精确地找到、准确描述",
+   "规定、明确要求、讲定、约定",
+   "把…合并、纳入、包含、吸收",
+   "逐步增长或发展、逐步升级"
+  ],
+  "kind": "单词",
+  "frames": [
+   "pinpoint the cause"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "rampant": {
+  "options": [
+   "猖獗的、肆虐的、泛滥的、蔓生的、疯长的",
+   "有实质的、大量的、真实的、独立存在的",
+   "不安全的、充满危险的、不牢靠的、不稳固的",
+   "谬误的、骗人的、靠不住的、不合理的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "run rampant"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "continuity": {
+  "options": [
+   "连续、持续",
+   "平衡、均衡",
+   "实现、完成",
+   "顺从、服从"
+  ],
+  "kind": "单词",
+  "frames": [
+   "ensure continuity"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "taciturn": {
+  "options": [
+   "沉默寡言的",
+   "不可撤回的",
+   "无处不在的",
+   "多种多样的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a taciturn man"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "lucid": {
+  "options": [
+   "清楚的、易懂的、神智清醒的",
+   "包揽无遗的、彻底的、详尽的",
+   "临时的、权宜之计的、凑合的",
+   "因岗位裁撤而失业的、多余的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a lucid account of 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "maverick": {
+  "options": [
+   "特立独行的人",
+   "碎片、瓦砾堆",
+   "辩护人、倡导者",
+   "支持者、拥护者"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a political maverick"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "notoriety": {
+  "options": [
+   "声名狼藉、臭名昭著",
+   "剽窃、抄袭、剽窃物",
+   "鼓励、激励、动机",
+   "推定、未经证实的假设"
+  ],
+  "kind": "单词",
+  "frames": [
+   "gain notoriety for 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "constituent": {
+  "options": [
+   "成分、选民、委托人",
+   "剽窃、抄袭、剽窃物",
+   "适应、改编、改制物",
+   "形态学、构词形态研究"
+  ],
+  "kind": "单词",
+  "frames": [
+   "meet local constituents"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "initiate": {
+  "options": [
+   "开始、创造、发起、接纳、让…加入",
+   "取代、迫使离开家园、撤职、使失业",
+   "系统阐述、明确表达、构想出、规划",
+   "栽种、使嵌入、使插入、使深留脑中"
+  ],
+  "kind": "单词",
+  "frames": [
+   "initiate negotiations"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "contrive": {
+  "options": [
+   "设法做到、巧妙安排",
+   "证明合法、整理版面",
+   "预示、成为…的前兆",
+   "受引力作用、被吸引"
+  ],
+  "kind": "单词",
+  "frames": [
+   "contrive to do 某事"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "allegiance": {
+  "options": [
+   "忠诚",
+   "休战",
+   "单调",
+   "理由"
+  ],
+  "kind": "单词",
+  "frames": [
+   "pledge allegiance to 某人"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "dominate": {
+  "options": [
+   "控制、支配、占优势、在…中占主要地位",
+   "放气、使缩小、紧缩通货、打击、使泄气",
+   "淹没、泛滥、使不胜负荷、使应接不暇",
+   "说明、举例说明、阐明、给…作插图说明"
+  ],
+  "kind": "单词",
+  "frames": [
+   "dominate the market"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "blur": {
+  "options": [
+   "使模糊",
+   "废止、废除",
+   "丧失、失去",
+   "把…归因于"
+  ],
+  "kind": "单词",
+  "frames": [
+   "blur the distinction between 甲 and 乙"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "commiserate": {
+  "options": [
+   "同情、怜悯",
+   "损害、削弱",
+   "丧失、失去",
+   "反对、谴责"
+  ],
+  "kind": "单词",
+  "frames": [
+   "commiserate with 某人 over 某事"
+  ],
+  "pos": [
+   "vi. 不及物动词"
+  ],
+  "grammar": ""
+ },
+ "conceivable": {
+  "options": [
+   "可能的、想得到的、可想像的",
+   "包揽无遗的、彻底的、详尽的",
+   "怀疑的、靠不住的、不确定的",
+   "怀疑的、怀疑论的、习惯怀疑的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "every conceivable means"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "on the verge of": {
+  "options": [
+   "濒临、即将",
+   "完全不可能",
+   "与某事不一致",
+   "从长远来看"
+  ],
+  "kind": "PP 介词短语",
+  "frames": [
+   "be on the verge of doing 某事"
+  ],
+  "pos": [
+   "prep. phr. PP 介词短语"
+  ],
+  "grammar": "on 表示处在边缘，of 引出即将发生的事，后可接名词或动名词。"
+ },
+ "probation": {
+  "options": [
+   "缓刑、试用、试用期",
+   "解毒药、矫正方法",
+   "适应、改编、改制物",
+   "破裂、缺口、漏洞"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be placed on probation"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "discriminate": {
+  "options": [
+   "辨别、区分",
+   "退位、放弃",
+   "唤起、引起",
+   "积聚、积累"
+  ],
+  "kind": "单词",
+  "frames": [
+   "discriminate between 甲 and 乙"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "inference": {
+  "options": [
+   "推论、推断",
+   "动机、目的",
+   "支流、富人",
+   "诚实、正直"
+  ],
+  "kind": "单词",
+  "frames": [
+   "draw an inference from 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "exasperate": {
+  "options": [
+   "恶化、使恼怒、激怒",
+   "事与愿违、适得其反",
+   "引渡、获取…的引渡",
+   "受引力作用、被吸引"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be exasperated by 某事"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "menace": {
+  "options": [
+   "威胁、恐吓",
+   "实现、完成",
+   "共识、一致",
+   "故事、叙述"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a menace to society"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "perfunctory": {
+  "options": [
+   "敷衍的、马虎的、得过且过的",
+   "临时的、权宜之计的、凑合的",
+   "可能的、想得到的、可想像的",
+   "庄严的、值得尊敬的、珍贵的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a perfunctory apology"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "a far cry from": {
+  "options": [
+   "与某事相去甚远",
+   "对某事提出异议",
+   "凶恶的、残暴的",
+   "荒谬的、荒唐的"
+  ],
+  "kind": "名词习语",
+  "frames": [
+   "甲 be a far cry from 乙"
+  ],
+  "pos": [
+   "n. phr. 名词习语"
+  ],
+  "grammar": "核心是名词短语 a far cry，from 引出比较的起点，可借距离理解差距。"
+ },
+ "bemuse": {
+  "options": [
+   "使困惑、使不知所措",
+   "联合抵制、拒绝参加",
+   "逐渐积累、产生利息",
+   "引渡、获取…的引渡"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be bemused by 某事"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "utterance": {
+  "options": [
+   "用言语表达、讲话、话语、言语、言论",
+   "偶然性、可能性、意外事件、附带事件",
+   "敌意、敌对、对抗、抵制、反对、否决",
+   "融合、熔化、熔接、融合物、核聚变"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a public utterance"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "hostility": {
+  "options": [
+   "敌意、敌对、对抗、抵制、反对、否决",
+   "融合、熔化、熔接、融合物、核聚变",
+   "用言语表达、讲话、话语、言语、言论",
+   "(意义、意见、颜色)细微差别"
+  ],
+  "kind": "单词",
+  "frames": [
+   "hostility towards 某人"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "account for": {
+  "options": [
+   "解释原因",
+   "逐渐接受",
+   "借助、利用",
+   "读出言外之意"
+  ],
+  "kind": "动词搭配",
+  "frames": [
+   "account for 某事"
+  ],
+  "pos": [
+   "v. phr. 动词搭配"
+  ],
+  "grammar": "for 引出需要解释的现象，不能把宾语放在 account 和 for 之间。另可用于说明占比。"
+ },
+ "sentiment": {
+  "options": [
+   "思想感情、情操、情绪",
+   "个人特有的语言习惯",
+   "入职培训、入门指导",
+   "推定、未经证实的假设"
+  ],
+  "kind": "单词",
+  "frames": [
+   "public sentiment"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "indemnify": {
+  "options": [
+   "赔偿、保护、使免于受罚",
+   "坚持、坚决认为、一定要",
+   "解开、阐明、解决、拆散",
+   "合并、汞齐化、调制汞合金"
+  ],
+  "kind": "单词",
+  "frames": [
+   "indemnify 某人 against loss"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "extort": {
+  "options": [
+   "强取、勒索",
+   "灌输、教导",
+   "同情、怜悯",
+   "厌恶、憎恨"
+  ],
+  "kind": "单词",
+  "frames": [
+   "extort money from 某人"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "irreversible": {
+  "options": [
+   "不可逆转的",
+   "难以克服的",
+   "多种多样的",
+   "丝毫未减的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "irreversible damage"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "hamper": {
+  "options": [
+   "妨碍、阻碍、牵制",
+   "对照、核对、整理",
+   "拆除、废除、取消",
+   "使无效、使无价值"
+  ],
+  "kind": "单词",
+  "frames": [
+   "hamper efforts to do 某事"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "contrived": {
+  "options": [
+   "不自然的、人为的",
+   "最重要的、首要的",
+   "破旧的、衰老的",
+   "间接的、基于旁证的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a contrived plot"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "consensus": {
+  "options": [
+   "共识、一致",
+   "敏锐、精明",
+   "刺激、促进",
+   "赦免、大赦"
+  ],
+  "kind": "单词",
+  "frames": [
+   "reach a consensus on 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "stem from": {
+  "options": [
+   "源于",
+   "逐渐接受",
+   "引发",
+   "解释原因"
+  ],
+  "kind": "动词搭配",
+  "frames": [
+   "某事 stem from 某种原因"
+  ],
+  "pos": [
+   "v. phr. 动词搭配"
+  ],
+  "grammar": "from 指向来源。主语是结果，介词后是原因。"
+ },
+ "carry out": {
+  "options": [
+   "执行、开展",
+   "废除、取消",
+   "单独挑出",
+   "严厉打击"
+  ],
+  "kind": "PV 短语动词",
+  "frames": [
+   "carry out 某项任务"
+  ],
+  "pos": [
+   "phr. v. PV 短语动词"
+  ],
+  "grammar": "out 是小品词，可理解为把计划落实。代词置中，如 carry it out。"
+ },
+ "manipulate": {
+  "options": [
+   "应付、处理、操纵、控制、影响",
+   "恰好相合、时间巧合、意见一致",
+   "培养、培育、鼓励、促进、领养",
+   "召集、对…进行点名、使振作"
+  ],
+  "kind": "单词",
+  "frames": [
+   "manipulate public opinion"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "unveil": {
+  "options": [
+   "揭幕、首次公开",
+   "仔细考虑、思考",
+   "彻底检修、赶上",
+   "碎裂、瓦解、解体"
+  ],
+  "kind": "单词",
+  "frames": [
+   "unveil a statue"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "asylum": {
+  "options": [
+   "避难所、疯人院、避难",
+   "思想感情、情操、情绪",
+   "附近、邻近、附近地区",
+   "入职培训、入门指导"
+  ],
+  "kind": "单词",
+  "frames": [
+   "seek political asylum"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "venerable": {
+  "options": [
+   "庄严的、值得尊敬的、珍贵的",
+   "清楚的、易懂的、神智清醒的",
+   "可能的、想得到的、可想像的",
+   "敷衍的、马虎的、得过且过的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a venerable institution"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "amend": {
+  "options": [
+   "修改、改善、改进",
+   "增加、提高、扩大",
+   "涨落、起伏、变化",
+   "拆除、废除、取消"
+  ],
+  "kind": "单词",
+  "frames": [
+   "amend a law"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "sanctuary": {
+  "options": [
+   "庇护所、避难之处",
+   "后裔、子孙、后代",
+   "个人特有的语言习惯",
+   "声名狼藉、臭名昭著"
+  ],
+  "kind": "单词",
+  "frames": [
+   "seek sanctuary in 某地"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "testimony": {
+  "options": [
+   "证词、证言、证据",
+   "弃权、节制、戒绝",
+   "某个方面、侧面",
+   "类比、类推、类似"
+  ],
+  "kind": "单词",
+  "frames": [
+   "give testimony in court"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "ostensible": {
+  "options": [
+   "表面上的、声称的",
+   "最重要的、首要的",
+   "公正的、没有偏见的",
+   "分离的、不相关联的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "the ostensible reason for 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "ingrained": {
+  "options": [
+   "根深蒂固的、彻头彻尾的、生染的",
+   "优雅的、轻飘的、缥缈的、超凡的",
+   "一致的、协调的、相符的、相容的",
+   "无秩序的、无计划的、组织混乱的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "deeply ingrained beliefs"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "consistent": {
+  "options": [
+   "一致的、协调的、相符的、相容的",
+   "无私的、公正的、冷漠的、廉洁的",
+   "禁止的、抑制的、令人望而却步的",
+   "良性的、和蔼的、亲切的、吉利的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be consistent with 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "brink": {
+  "options": [
+   "边缘",
+   "诊断",
+   "单调",
+   "特权"
+  ],
+  "kind": "单词",
+  "frames": [
+   "on the brink of collapse"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "mimic": {
+  "options": [
+   "模仿、摹拟",
+   "辨别、区分",
+   "腐蚀、侵蚀",
+   "损害、削弱"
+  ],
+  "kind": "单词",
+  "frames": [
+   "mimic an accent"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "dismantle": {
+  "options": [
+   "拆除、废除、取消",
+   "同意、赞成、答应",
+   "对照、核对、整理",
+   "回报、回应、报答"
+  ],
+  "kind": "单词",
+  "frames": [
+   "dismantle a machine"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "take for granted": {
+  "options": [
+   "视为理所当然",
+   "对某事提出异议",
+   "借助、利用",
+   "读出言外之意"
+  ],
+  "kind": "动词搭配",
+  "frames": [
+   "take 某事 for granted"
+  ],
+  "pos": [
+   "v. phr. 动词搭配"
+  ],
+  "grammar": "for 引出对宾语的判断。短宾语通常放中间，如 take it for granted，较长宾语可以后置。"
+ },
+ "incite": {
+  "options": [
+   "激励、煽动",
+   "证实、证明",
+   "怂恿、引诱",
+   "胜过、超过"
+  ],
+  "kind": "单词",
+  "frames": [
+   "incite 某人 to violence"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "defer": {
+  "options": [
+   "推迟、延期",
+   "背离、偏离",
+   "屈服、投降",
+   "证实、证明"
+  ],
+  "kind": "单词",
+  "frames": [
+   "defer a decision"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "decadence": {
+  "options": [
+   "颓废",
+   "特权",
+   "诊断",
+   "倾向"
+  ],
+  "kind": "单词",
+  "frames": [
+   "moral decadence"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "consent": {
+  "options": [
+   "同意、赞成、答应",
+   "增加、提高、扩大",
+   "补偿、赔偿、弥补",
+   "跨坐、两腿叉开坐"
+  ],
+  "kind": "单词",
+  "frames": [
+   "give consent to 某事"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "perceptive": {
+  "options": [
+   "有洞察力的、敏锐的",
+   "不对称的、非对称的",
+   "直率的、直截了当的",
+   "分离的、不相关联的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a perceptive observer"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "protract": {
+  "options": [
+   "延长、拖延",
+   "腐蚀、侵蚀",
+   "厌恶、憎恨",
+   "激起、引起"
+  ],
+  "kind": "单词",
+  "frames": [
+   "protract negotiations"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "deduce": {
+  "options": [
+   "演绎、推断",
+   "化装、伪装",
+   "种植、培养",
+   "反对、谴责"
+  ],
+  "kind": "单词",
+  "frames": [
+   "deduce 结论 from 证据"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "hypothesis": {
+  "options": [
+   "假设、假定、假说、猜想",
+   "怀乡病、留恋过去、怀旧",
+   "行话、行业术语、黑话",
+   "思想感情、情操、情绪"
+  ],
+  "kind": "单词",
+  "frames": [
+   "test a hypothesis"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "amenity": {
+  "options": [
+   "福利、愉快、便利设施",
+   "形态学、构词形态研究",
+   "附近、邻近、附近地区",
+   "入职培训、入门指导"
+  ],
+  "kind": "单词",
+  "frames": [
+   "local amenities"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "assertive": {
+  "options": [
+   "肯定的、独断的、坚定而自信的",
+   "怀疑的、怀疑论的、习惯怀疑的",
+   "临时的、权宜之计的、凑合的",
+   "包揽无遗的、彻底的、详尽的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an assertive manner"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "unassuming": {
+  "options": [
+   "谦逊的、不装腔作势的、不出风头的",
+   "全神贯注的、心事重重的、被先占的",
+   "含糊其辞的、不明确的、模棱两可的",
+   "可理解的、明了的、仅能用智力了解的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an unassuming manner"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "declare": {
+  "options": [
+   "正式宣布、声明、断言",
+   "把…强加于、征、处以",
+   "传送、运送、表达、传递",
+   "使合法、赋予合法权利"
+  ],
+  "kind": "单词",
+  "frames": [
+   "declare a state of emergency"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "put up with": {
+  "options": [
+   "忍受",
+   "取消",
+   "弥补",
+   "单独挑出"
+  ],
+  "kind": "PV 短语动词",
+  "frames": [
+   "put up with 某人或某事"
+  ],
+  "pos": [
+   "phr. v. PV 短语动词"
+  ],
+  "grammar": "up 是小品词，with 是介词，宾语跟在 with 后。这个固定组合整体表示忍受。"
+ },
+ "debris": {
+  "options": [
+   "碎片、瓦砾堆",
+   "欺骗、诡计",
+   "刺激、促进",
+   "僵局、僵局"
+  ],
+  "kind": "单词",
+  "frames": [
+   "clear away debris"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "investigate": {
+  "options": [
+   "调查",
+   "劝告",
+   "屈尊",
+   "巩固"
+  ],
+  "kind": "单词",
+  "frames": [
+   "investigate a complaint"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "imprudent": {
+  "options": [
+   "轻率的、鲁莽的、不小心的",
+   "易弯曲的、柔韧的、灵活的",
+   "绝对可靠的、不会出错的",
+   "煽动性的、易激起冲突的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an imprudent decision"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "impetuous": {
+  "options": [
+   "冲动的、猛烈的、鲁莽的",
+   "并行的、间接的、附带的",
+   "专横的、迫切的、傲慢的",
+   "逃亡的、无常的、易变的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an impetuous decision"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "cascade": {
+  "options": [
+   "小瀑布",
+   "破坏活动",
+   "语义学",
+   "病理学"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a cascade of colour"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "step down": {
+  "options": [
+   "辞去职务",
+   "严厉打击",
+   "遭遇阻力",
+   "归结为"
+  ],
+  "kind": "PV 短语动词",
+  "frames": [
+   "step down as 某个职务"
+  ],
+  "pos": [
+   "phr. v. PV 短语动词"
+  ],
+  "grammar": "down 是小品词，以高低表示职位。as 引出辞去的具体职务。"
+ },
+ "call off": {
+  "options": [
+   "取消",
+   "忍受",
+   "达到预期",
+   "阻碍发展"
+  ],
+  "kind": "PV 短语动词",
+  "frames": [
+   "call off 某项活动"
+  ],
+  "pos": [
+   "phr. v. PV 短语动词"
+  ],
+  "grammar": "off 是小品词，表示让原定活动停止。call it off 可指取消，put it off 指推迟。"
+ },
+ "come to terms with": {
+  "options": [
+   "逐渐接受",
+   "解释原因",
+   "引发",
+   "视为理所当然"
+  ],
+  "kind": "动词搭配",
+  "frames": [
+   "come to terms with 某种事实"
+  ],
+  "pos": [
+   "v. phr. 动词搭配"
+  ],
+  "grammar": "to 引出 terms，with 引出需要面对的事实。这里指心理上的接受，未必表示赞同。"
+ },
+ "autonomous": {
+  "options": [
+   "自治的、自主的、自发的",
+   "最初的、开始的、词首的",
+   "逃亡的、无常的、易变的",
+   "著名的、杰出的、辉煌的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an autonomous region"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "predisposition": {
+  "options": [
+   "倾向",
+   "单调",
+   "忠诚",
+   "特权"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a predisposition to 某种疾病"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "nuance": {
+  "options": [
+   "(意义、意见、颜色)细微差别",
+   "本国话、方言、土语、民间风格",
+   "阴谋、诡计、复杂的事、私通",
+   "推动、促进、刺激、推动力"
+  ],
+  "kind": "单词",
+  "frames": [
+   "nuances of meaning"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "dividend": {
+  "options": [
+   "红利、股息",
+   "动机、目的",
+   "回弹、弹性",
+   "驱逐、开除"
+  ],
+  "kind": "单词",
+  "frames": [
+   "pay a dividend"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "constitute": {
+  "options": [
+   "组成、构成、设立、成立",
+   "想出、构想、设想、怀孕",
+   "估计、估量、估价、评价",
+   "传送、运送、表达、传递"
+  ],
+  "kind": "单词",
+  "frames": [
+   "constitute a threat"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "override": {
+  "options": [
+   "推翻、不顾、践踏",
+   "避免、防止、转移",
+   "委托、交付、托付",
+   "恶化、加重、加剧"
+  ],
+  "kind": "单词",
+  "frames": [
+   "override a decision"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "misconception": {
+  "options": [
+   "误解、错误想法",
+   "直觉、直觉知识",
+   "失望、幻想破灭",
+   "庇护所、避难之处"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a common misconception about 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "provisional": {
+  "options": [
+   "临时的、暂时性的",
+   "说教的、教诲的",
+   "潜在的、根本的",
+   "侧面的、旁边的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a provisional booking"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "forthright": {
+  "options": [
+   "直率的、直截了当的",
+   "直接相关的、切题的",
+   "一丝不苟的、严谨的",
+   "公正的、没有偏见的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a forthright answer"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "conceited": {
+  "options": [
+   "自负的、狂想的、逞能的",
+   "令人费解的、深不可测的",
+   "互补的、补充的、补足的",
+   "并行的、间接的、附带的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be conceited about 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "analogy": {
+  "options": [
+   "类比、类推、类似",
+   "评价、估价、估计",
+   "影响(力)、作用",
+   "解毒药、矫正方法"
+  ],
+  "kind": "单词",
+  "frames": [
+   "draw an analogy between 甲 and 乙"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "sustenance": {
+  "options": [
+   "食物、营养",
+   "威胁、恐吓",
+   "混乱、骚动",
+   "摇动、焦虑"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a source of sustenance"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "acquiesce": {
+  "options": [
+   "默许、勉强同意",
+   "萌芽、迅速发展",
+   "彻底检修、赶上",
+   "使恢复、使复原"
+  ],
+  "kind": "单词",
+  "frames": [
+   "acquiesce in 某项决定"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "contingency": {
+  "options": [
+   "偶然性、可能性、意外事件、附带事件",
+   "伤亡、伤亡者、损失的东西、伤亡事故",
+   "融合、熔化、熔接、融合物、核聚变",
+   "用言语表达、讲话、话语、言语、言论"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a contingency plan"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "in the wake of": {
+  "options": [
+   "在某事之后、受其影响",
+   "从长远来看",
+   "与某事不一致",
+   "完全不可能"
+  ],
+  "kind": "PP 介词短语",
+  "frames": [
+   "in the wake of 某事件"
+  ],
+  "pos": [
+   "prep. phr. PP 介词短语"
+  ],
+  "grammar": "wake 指船后留下的波纹。in 表示身处余波之中，of 引出先发生的事。"
+ },
+ "burgeon": {
+  "options": [
+   "萌芽、迅速发展",
+   "默许、勉强同意",
+   "使恢复、使复原",
+   "委托、交付、托付"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a burgeoning industry"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "deduct": {
+  "options": [
+   "扣除、减去",
+   "腐蚀、侵蚀",
+   "延长、拖延",
+   "废止、废除"
+  ],
+  "kind": "单词",
+  "frames": [
+   "deduct 某笔钱 from 总额"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "notwithstanding": {
+  "options": [
+   "尽管、即使",
+   "胜过、超过",
+   "不可避免的",
+   "撤离、疏散"
+  ],
+  "kind": "单词",
+  "frames": [
+   "notwithstanding their differences"
+  ],
+  "pos": [
+   "prep. 单词"
+  ],
+  "grammar": ""
+ },
+ "sanitation": {
+  "options": [
+   "卫生设备、卫生环境",
+   "行话、行业术语、黑话",
+   "思想感情、情操、情绪",
+   "附近、邻近、附近地区"
+  ],
+  "kind": "单词",
+  "frames": [
+   "poor sanitation"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "exemplify": {
+  "options": [
+   "举例说明",
+   "厌恶、憎恨",
+   "保持、维持",
+   "扣除、减去"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be exemplified by 某事"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "neutral": {
+  "options": [
+   "中立的、无明显特性的",
+   "有洞察力的、敏锐的",
+   "分离的、不相关联的",
+   "司法鉴定的、法医的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "remain neutral"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "confer": {
+  "options": [
+   "授予(称号、学位等)、协商",
+   "规定、明确要求、讲定、约定",
+   "假定、要求、视…为理所当然",
+   "猛然抛下、突然发生、加速"
+  ],
+  "kind": "单词",
+  "frames": [
+   "confer 权力 on 某人"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "give rise to": {
+  "options": [
+   "引发",
+   "解释原因",
+   "逐渐接受",
+   "读出言外之意"
+  ],
+  "kind": "动词搭配",
+  "frames": [
+   "某事 give rise to 某种后果"
+  ],
+  "pos": [
+   "v. phr. 动词搭配"
+  ],
+  "grammar": "rise 是名词，to 是介词，引出结果。用于正式分析，主语通常是起因。"
+ },
+ "single out": {
+  "options": [
+   "单独挑出",
+   "严厉打击",
+   "逐步淘汰",
+   "不加理会"
+  ],
+  "kind": "PV 短语动词",
+  "frames": [
+   "single out 某人 for 某事"
+  ],
+  "pos": [
+   "phr. v. PV 短语动词"
+  ],
+  "grammar": "out 是小品词，像从一群人中挑出一位。for 引出特别关注的原因。"
+ },
+ "semantic": {
+  "options": [
+   "语义的",
+   "学究式的",
+   "客观的",
+   "矛盾的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a semantic distinction"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "pragmatic": {
+  "options": [
+   "务实的、实事求是的、实用主义观点的",
+   "脆弱的、虚弱的、易碎的、易受伤害的",
+   "谦逊的、不装腔作势的、不出风头的",
+   "一丝不苟的、小心翼翼的、拘泥小节的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a pragmatic approach to 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "endorse": {
+  "options": [
+   "支持、赞同",
+   "撤离、疏散",
+   "悲痛、哀悼",
+   "推迟、延期"
+  ],
+  "kind": "单词",
+  "frames": [
+   "endorse a proposal"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "entrust": {
+  "options": [
+   "委托、交付、托付",
+   "放弃、放手、让渡",
+   "使无效、使无价值",
+   "跨坐、两腿叉开坐"
+  ],
+  "kind": "单词",
+  "frames": [
+   "entrust 某人 with 某事"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "extol": {
+  "options": [
+   "赞颂、赞美、颂扬",
+   "恶化、加重、加剧",
+   "对照、核对、整理",
+   "补偿、赔偿、弥补"
+  ],
+  "kind": "单词",
+  "frames": [
+   "extol the virtues of 某物"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "procure": {
+  "options": [
+   "(努力)取得、获得",
+   "受引力作用、被吸引",
+   "证明合法、整理版面",
+   "恶化、使恼怒、激怒"
+  ],
+  "kind": "单词",
+  "frames": [
+   "procure supplies"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "motif": {
+  "options": [
+   "主题、基本花纹",
+   "误解、错误想法",
+   "微观世界、缩影",
+   "正式授权、委托"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a recurring motif"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "posterity": {
+  "options": [
+   "后裔、子孙、后代",
+   "类比、类推、类似",
+   "转移注意力的举动",
+   "主题、基本花纹"
+  ],
+  "kind": "单词",
+  "frames": [
+   "preserve 某物 for posterity"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "stimulus": {
+  "options": [
+   "刺激、促进",
+   "实现、完成",
+   "赦免、大赦",
+   "欺骗、诡计"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a stimulus to growth"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "exhort": {
+  "options": [
+   "劝告",
+   "调查",
+   "屈尊",
+   "巩固"
+  ],
+  "kind": "单词",
+  "frames": [
+   "exhort 某人 to do 某事"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "transcend": {
+  "options": [
+   "超越、胜过、优于",
+   "放弃、放手、让渡",
+   "恶化、加重、加剧",
+   "合作、勾结、通敌"
+  ],
+  "kind": "单词",
+  "frames": [
+   "transcend political divisions"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "take up": {
+  "options": [
+   "占用时间或空间",
+   "着手、打算",
+   "把承诺落实",
+   "拒绝提议"
+  ],
+  "kind": "PV 短语动词",
+  "frames": [
+   "某事 take up 时间或空间"
+  ],
+  "pos": [
+   "phr. v. PV 短语动词"
+  ],
+  "grammar": "up 是小品词，表示资源被占用。也可指开始从事某项活动，如 take up swimming。"
+ },
+ "repudiate": {
+  "options": [
+   "拒绝、否定、批判、与…断绝关系、拒付",
+   "放气、使缩小、紧缩通货、打击、使泄气",
+   "篡改、干预、损害、削弱、玩弄、贿赂",
+   "淹没、泛滥、使不胜负荷、使应接不暇"
+  ],
+  "kind": "单词",
+  "frames": [
+   "repudiate an offer"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "debilitate": {
+  "options": [
+   "使衰弱、使虚弱",
+   "使隔离、使孤立",
+   "阐明、使…清楚",
+   "默许、勉强同意"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be debilitated by illness"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "justify": {
+  "options": [
+   "证明合法、整理版面",
+   "恶化、使恼怒、激怒",
+   "设法做到、巧妙安排",
+   "修改、改善、改进"
+  ],
+  "kind": "单词",
+  "frames": [
+   "justify doing 某事"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "embezzle": {
+  "options": [
+   "盗用、挪用、贪污",
+   "恶化、加重、加剧",
+   "补偿、赔偿、弥补",
+   "合作、勾结、通敌"
+  ],
+  "kind": "单词",
+  "frames": [
+   "embezzle funds"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "imperious": {
+  "options": [
+   "专横的、迫切的、傲慢的",
+   "逃亡的、无常的、易变的",
+   "自治的、自主的、自发的",
+   "著名的、杰出的、辉煌的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an imperious gesture"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "dubious": {
+  "options": [
+   "怀疑的、靠不住的、不确定的",
+   "包揽无遗的、彻底的、详尽的",
+   "因岗位裁撤而失业的、多余的",
+   "可能的、想得到的、可想像的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a dubious argument"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "make up for": {
+  "options": [
+   "弥补",
+   "忍受",
+   "逐步淘汰",
+   "证实"
+  ],
+  "kind": "PV 短语动词",
+  "frames": [
+   "make up for 某项损失"
+  ],
+  "pos": [
+   "phr. v. PV 短语动词"
+  ],
+  "grammar": "up 是小品词，像补齐缺口。for 是介词，引出需要弥补的损失。"
+ },
+ "imperil": {
+  "options": [
+   "使陷于危险、危及",
+   "恶化、加重、加剧",
+   "妨碍、阻碍、牵制",
+   "列举、枚举、计算"
+  ],
+  "kind": "单词",
+  "frames": [
+   "imperil economic recovery"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "transcribe": {
+  "options": [
+   "抄写、誊写、打印、转录",
+   "唆使、煽动、教唆、怂恿",
+   "消散、消失、浪费、挥霍",
+   "想出、构想、设想、怀孕"
+  ],
+  "kind": "单词",
+  "frames": [
+   "transcribe a manuscript"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "exorbitant": {
+  "options": [
+   "要价过高的、过分的",
+   "间接的、基于旁证的",
+   "法律规定的、既定的",
+   "疑问的、表示提问的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "exorbitant prices"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "wary": {
+  "options": [
+   "谨慎的、小心的",
+   "懒惰的、无痛的",
+   "有力的、有效的",
+   "侧面的、旁边的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be wary of 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "come up against": {
+  "options": [
+   "遭遇阻力",
+   "拒绝提议",
+   "不加理会",
+   "把承诺落实"
+  ],
+  "kind": "PV 短语动词",
+  "frames": [
+   "come up against 某种阻力"
+  ],
+  "pos": [
+   "phr. v. PV 短语动词"
+  ],
+  "grammar": "up 是小品词，against 是介词，像迎面碰到一道障碍。宾语紧跟 against。"
+ },
+ "objective": {
+  "options": [
+   "客观的",
+   "耐用的",
+   "类似的",
+   "语义的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "remain objective"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "loath": {
+  "options": [
+   "不愿意的",
+   "学究式的",
+   "积累的",
+   "喜怒无常的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be loath to do 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "initial": {
+  "options": [
+   "最初的、开始的、词首的",
+   "令人费解的、深不可测的",
+   "自治的、自主的、自发的",
+   "熟悉的、精通的、亲近的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an initial reaction"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "flourish": {
+  "options": [
+   "繁荣、茂盛、兴旺",
+   "使无效、使无价值",
+   "预报、预测、预示",
+   "报复、反击、复仇"
+  ],
+  "kind": "单词",
+  "frames": [
+   "business flourishes"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "fluctuate": {
+  "options": [
+   "涨落、起伏、变化",
+   "繁荣、茂盛、兴旺",
+   "把遣返回国、归国",
+   "使陷于危险、危及"
+  ],
+  "kind": "单词",
+  "frames": [
+   "fluctuate between 甲 and 乙"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "induction": {
+  "options": [
+   "入职培训、入门指导",
+   "成分、选民、委托人",
+   "声名狼藉、臭名昭著",
+   "缓刑、试用、试用期"
+  ],
+  "kind": "单词",
+  "frames": [
+   "staff induction"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "brush aside": {
+  "options": [
+   "不加理会",
+   "逐步淘汰",
+   "拒绝提议",
+   "达到预期"
+  ],
+  "kind": "PV 短语动词",
+  "frames": [
+   "brush aside 某人的顾虑"
+  ],
+  "pos": [
+   "phr. v. PV 短语动词"
+  ],
+  "grammar": "aside 是小品词，像用手把东西拂到一旁。代词置中，如 brush it aside。"
+ },
+ "requisite": {
+  "options": [
+   "必需的、必要的",
+   "端庄的、严肃的",
+   "潜在的、根本的",
+   "自负的、夸大的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "the requisite qualifications"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "commitment": {
+  "options": [
+   "所承诺之事",
+   "驱逐、开除",
+   "忽略、疏忽",
+   "红利、股息"
+  ],
+  "kind": "单词",
+  "frames": [
+   "make a commitment to do 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "distract": {
+  "options": [
+   "转移、使分心",
+   "回避、躲避\"",
+   "利用、把握机会",
+   "保持、维持"
+  ],
+  "kind": "单词",
+  "frames": [
+   "distract 某人 from 某事"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "condemn": {
+  "options": [
+   "声讨、极力谴责、给…判刑",
+   "同时发生、意见相同、一致",
+   "唆使、煽动、教唆、怂恿",
+   "消散、消失、浪费、挥霍"
+  ],
+  "kind": "单词",
+  "frames": [
+   "strongly condemn 某种行为"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "prerogative": {
+  "options": [
+   "特权",
+   "倾向",
+   "边缘",
+   "病理学"
+  ],
+  "kind": "单词",
+  "frames": [
+   "the prerogative of 某人"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "conscientious": {
+  "options": [
+   "认真的、诚心诚意的",
+   "公正的、没有偏见的",
+   "非常讨厌的、可憎的",
+   "能传导电的、导电的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a conscientious worker"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "meddle": {
+  "options": [
+   "干涉(预)",
+   "牵涉、需要",
+   "反对、谴责",
+   "演绎、推断"
+  ],
+  "kind": "单词",
+  "frames": [
+   "meddle in 某人的事务"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "inescapable": {
+  "options": [
+   "无法回避的",
+   "丝毫未减的",
+   "容易受影响的",
+   "无法调和的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an inescapable fact"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "impair": {
+  "options": [
+   "损害、削弱",
+   "干涉(预)",
+   "唤起、引起",
+   "推迟、延期"
+  ],
+  "kind": "单词",
+  "frames": [
+   "impair judgement"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "differentiate": {
+  "options": [
+   "区分、区别、差别对待、区别对待",
+   "侵入、侵占、侵犯、侵蚀、蚕食",
+   "使道德败坏、使堕落、使士气低落",
+   "栽种、使嵌入、使插入、使深留脑中"
+  ],
+  "kind": "单词",
+  "frames": [
+   "differentiate 甲 from 乙"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "coherent": {
+  "options": [
+   "条理清楚的、连贯的、一致的、协调的",
+   "谬误的、骗人的、靠不住的、不合理的",
+   "含糊其辞的、不明确的、模棱两可的",
+   "猖獗的、肆虐的、泛滥的、蔓生的、疯长的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a coherent whole"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "adhere": {
+  "options": [
+   "遵守、坚持",
+   "废止、废除",
+   "证实、证明",
+   "牵涉、需要"
+  ],
+  "kind": "单词",
+  "frames": [
+   "adhere to a code of conduct"
+  ],
+  "pos": [
+   "vi. 不及物动词"
+  ],
+  "grammar": ""
+ },
+ "interpret": {
+  "options": [
+   "解释、说明、口译、翻译",
+   "抑制、约束、起抑制作用",
+   "想出、构想、设想、怀孕",
+   "唆使、煽动、教唆、怂恿"
+  ],
+  "kind": "单词",
+  "frames": [
+   "interpret for 某人"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "nostalgia": {
+  "options": [
+   "怀乡病、留恋过去、怀旧",
+   "假设、假定、假说、猜想",
+   "形态学、构词形态研究",
+   "避难所、疯人院、避难"
+  ],
+  "kind": "单词",
+  "frames": [
+   "nostalgia for the past"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "prerequisite": {
+  "options": [
+   "先决条件、前提",
+   "直觉、直觉知识",
+   "支持者、拥护者",
+   "坚定的信念、确信"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a prerequisite for 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "formulate": {
+  "options": [
+   "系统阐述、明确表达、构想出、规划",
+   "淹没、泛滥、使不胜负荷、使应接不暇",
+   "篡改、干预、损害、削弱、玩弄、贿赂",
+   "恰好相合、时间巧合、意见一致"
+  ],
+  "kind": "单词",
+  "frames": [
+   "formulate a plan"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "inquisitive": {
+  "options": [
+   "好奇的、好问的、爱打听的",
+   "艳丽的、火焰似的、炫耀的",
+   "易弯曲的、柔韧的、灵活的",
+   "煽动性的、易激起冲突的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an inquisitive nature"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "sceptical": {
+  "options": [
+   "怀疑的、怀疑论的、习惯怀疑的",
+   "无秩序的、无计划的、组织混乱的",
+   "天真的、坦白的、正直的、朴实的",
+   "庄严的、值得尊敬的、珍贵的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be sceptical about 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "corroborate": {
+  "options": [
+   "证实、使坚固",
+   "告发、起诉",
+   "揭幕、首次公开",
+   "使恢复、使复原"
+  ],
+  "kind": "单词",
+  "frames": [
+   "corroborate an account"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "idiolect": {
+  "options": [
+   "个人特有的语言习惯",
+   "成分、选民、委托人",
+   "声名狼藉、臭名昭著",
+   "福利、愉快、便利设施"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a speaker’s idiolect"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "improvise": {
+  "options": [
+   "即席创作、临时凑成",
+   "(努力)取得、获得",
+   "再斟满、添加、补充",
+   "引渡、获取…的引渡"
+  ],
+  "kind": "单词",
+  "frames": [
+   "improvise a speech"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "admonish": {
+  "options": [
+   "告诫、劝告",
+   "遵守、坚持",
+   "超过、胜过",
+   "积聚、积累"
+  ],
+  "kind": "单词",
+  "frames": [
+   "admonish 某人 not to do 某事"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "affiliate": {
+  "options": [
+   "附属于",
+   "使模糊",
+   "屈尊",
+   "并列、并置"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a local affiliate"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "conceive": {
+  "options": [
+   "想出、构想、设想、怀孕",
+   "解释、说明、口译、翻译",
+   "消散、消失、浪费、挥霍",
+   "拥抱、信奉、皈依、包含"
+  ],
+  "kind": "单词",
+  "frames": [
+   "conceive the idea of doing 某事"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "alternate": {
+  "options": [
+   "轮流、交替",
+   "废止、废除",
+   "隔离、分开",
+   "干涉(预)"
+  ],
+  "kind": "单词",
+  "frames": [
+   "alternate between 甲 and 乙"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "abolish": {
+  "options": [
+   "废止、废除",
+   "模仿、摹拟",
+   "激励、煽动",
+   "种植、培养"
+  ],
+  "kind": "单词",
+  "frames": [
+   "abolish slavery"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "cumulative": {
+  "options": [
+   "积累的",
+   "客观的",
+   "不愿意的",
+   "即席的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a cumulative effect"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "fallacious": {
+  "options": [
+   "谬误的、骗人的、靠不住的、不合理的",
+   "一丝不苟的、小心翼翼的、拘泥小节的",
+   "脆弱的、虚弱的、易碎的、易受伤害的",
+   "谦逊的、不装腔作势的、不出风头的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a fallacious argument"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "impede": {
+  "options": [
+   "阻碍、妨碍",
+   "告发、起诉",
+   "撤离、疏散",
+   "代替、取代"
+  ],
+  "kind": "单词",
+  "frames": [
+   "impede progress"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "discreet": {
+  "options": [
+   "谨慎的、思虑两全的",
+   "无意的、疏忽造成的",
+   "司法鉴定的、法医的",
+   "直率的、直截了当的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be discreet about 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "maintain": {
+  "options": [
+   "保持、维持",
+   "仲裁、公断",
+   "证实、证明",
+   "腐蚀、侵蚀"
+  ],
+  "kind": "单词",
+  "frames": [
+   "maintain contact with 某人"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "hapless": {
+  "options": [
+   "倒霉的、不幸的",
+   "破旧的、衰老的",
+   "谨慎的、小心的",
+   "机密的、信任的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a hapless victim"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "inundate": {
+  "options": [
+   "淹没、泛滥、使不胜负荷、使应接不暇",
+   "栽种、使嵌入、使插入、使深留脑中",
+   "系统阐述、明确表达、构想出、规划",
+   "取代、迫使离开家园、撤职、使失业"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be inundated with requests"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "straddle": {
+  "options": [
+   "跨坐、两腿叉开坐",
+   "繁荣、茂盛、兴旺",
+   "推翻、不顾、践踏",
+   "妥协、放弃、危及"
+  ],
+  "kind": "单词",
+  "frames": [
+   "straddle a motorcycle"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "in lieu of": {
+  "options": [
+   "代替",
+   "完全不可能",
+   "濒临、即将",
+   "与某事不一致"
+  ],
+  "kind": "PP 介词短语",
+  "frames": [
+   "甲 in lieu of 乙"
+  ],
+  "pos": [
+   "prep. phr. PP 介词短语"
+  ],
+  "grammar": "lieu 有位置之意，of 引出被替代的项目。多见于正式安排和合同。"
+ },
+ "qualitative": {
+  "options": [
+   "性质的、质量的、定性的",
+   "并行的、间接的、附带的",
+   "绝对可靠的、不会出错的",
+   "熟悉的、精通的、亲近的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a qualitative difference"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "vernacular": {
+  "options": [
+   "本国话、方言、土语、民间风格",
+   "融合、熔化、熔接、融合物、核聚变",
+   "假设、假定、假说、猜想",
+   "催化剂、造成变化的人或事"
+  ],
+  "kind": "单词",
+  "frames": [
+   "the local vernacular"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "fruition": {
+  "options": [
+   "实现、完成",
+   "泥潭、泥沼",
+   "欺骗、诡计",
+   "忽略、疏忽"
+  ],
+  "kind": "单词",
+  "frames": [
+   "come to fruition"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "exceed": {
+  "options": [
+   "超过、胜过",
+   "证实、证明",
+   "化装、伪装",
+   "把…归因于"
+  ],
+  "kind": "单词",
+  "frames": [
+   "exceed the limit"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "hold back": {
+  "options": [
+   "阻碍发展",
+   "单独挑出",
+   "不加理会",
+   "达到预期"
+  ],
+  "kind": "PV 短语动词",
+  "frames": [
+   "hold 某人或某事 back"
+  ],
+  "pos": [
+   "phr. v. PV 短语动词"
+  ],
+  "grammar": "back 是小品词，像把向前的人拉住。代词放中间，如 hold them back。"
+ },
+ "abundance": {
+  "options": [
+   "大量、丰富、充足、充裕",
+   "假定、推测、想像、见解",
+   "结构、配置、轮廓、外形",
+   "下属、下级、部属、属下"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an abundance of 某物"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "tenure": {
+  "options": [
+   "占有、授予…终身职位",
+   "附近、邻近、附近地区",
+   "避难所、疯人院、避难",
+   "思想感情、情操、情绪"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be granted tenure"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "baffle": {
+  "options": [
+   "使困惑、难倒",
+   "证实、使坚固",
+   "使面对、面临",
+   "支持、赞同"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be baffled by 某事"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "constrain": {
+  "options": [
+   "迫使、约束",
+   "轮流、交替",
+   "屈服、投降",
+   "告发、起诉"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be constrained by 某种条件"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "subordinate": {
+  "options": [
+   "下属、下级、部属、属下",
+   "不和、争执、封地、世仇",
+   "结构、配置、轮廓、外形",
+   "行话、行业术语、黑话"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a senior officer and his subordinates"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "facilitate": {
+  "options": [
+   "促进、帮助、使容易",
+   "使困惑、使不知所措",
+   "证明合法、整理版面",
+   "设法做到、巧妙安排"
+  ],
+  "kind": "单词",
+  "frames": [
+   "facilitate communication"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "take issue with": {
+  "options": [
+   "对某事提出异议",
+   "视为理所当然",
+   "借助、利用",
+   "解释原因"
+  ],
+  "kind": "动词搭配",
+  "frames": [
+   "take issue with 某种说法"
+  ],
+  "pos": [
+   "v. phr. 动词搭配"
+  ],
+  "grammar": "issue 是名词，with 是介词，引出争议对象。常用于有理据的反驳。"
+ },
+ "mediate": {
+  "options": [
+   "调解、斡旋、居中",
+   "补偿、赔偿、弥补",
+   "歪曲、弄歪、曲解",
+   "列举、枚举、计算"
+  ],
+  "kind": "单词",
+  "frames": [
+   "mediate between 双方"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "omnipresent": {
+  "options": [
+   "无处不在的",
+   "不可避免的",
+   "无法调和的",
+   "喜怒无常的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an omnipresent threat"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "disintegrate": {
+  "options": [
+   "碎裂、瓦解、解体",
+   "繁荣、茂盛、兴旺",
+   "赞颂、赞美、颂扬",
+   "使无效、使无价值"
+  ],
+  "kind": "单词",
+  "frames": [
+   "disintegrate in mid-air"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "phase out": {
+  "options": [
+   "逐步淘汰",
+   "削减用量",
+   "拒绝提议",
+   "阻碍发展"
+  ],
+  "kind": "PV 短语动词",
+  "frames": [
+   "phase out 某种产品"
+  ],
+  "pos": [
+   "phr. v. PV 短语动词"
+  ],
+  "grammar": "out 是小品词，表示逐渐退出使用。代词放中间，如 phase it out。"
+ },
+ "microcosm": {
+  "options": [
+   "微观世界、缩影",
+   "正式授权、委托",
+   "财团、联合、合伙",
+   "解毒药、矫正方法"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a microcosm of society"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "antidote": {
+  "options": [
+   "解毒药、矫正方法",
+   "坚定的信念、确信",
+   "影响(力)、作用",
+   "直觉、直觉知识"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an antidote to 某种毒物"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "embrace": {
+  "options": [
+   "拥抱、信奉、皈依、包含",
+   "组成、构成、设立、成立",
+   "唆使、煽动、教唆、怂恿",
+   "赔偿、保护、使免于受罚"
+  ],
+  "kind": "单词",
+  "frames": [
+   "embrace 某人 warmly"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "impose": {
+  "options": [
+   "把…强加于、征、处以",
+   "充实、使丰富、使富裕",
+   "剥削、开发、开拓、利用",
+   "使丧失正常活动能力"
+  ],
+  "kind": "单词",
+  "frames": [
+   "impose 某种观念 on 某人"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "concur": {
+  "options": [
+   "同时发生、意见相同、一致",
+   "扮演、模仿、拟人、人格化",
+   "授予(称号、学位等)、协商",
+   "逐步增长或发展、逐步升级"
+  ],
+  "kind": "单词",
+  "frames": [
+   "concur with 某人 on 某事"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "irreconcilable": {
+  "options": [
+   "无法调和的",
+   "无处不在的",
+   "无法回避的",
+   "难以克服的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be irreconcilable with 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "adverse": {
+  "options": [
+   "不利的、有害的",
+   "滑稽的、荒唐的",
+   "懒惰的、无痛的",
+   "炫耀的、招摇的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "have an adverse effect on 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "incorporate": {
+  "options": [
+   "把…合并、纳入、包含、吸收",
+   "规定、明确要求、讲定、约定",
+   "查明、精确地找到、准确描述",
+   "培养、培育、鼓励、促进、领养"
+  ],
+  "kind": "单词",
+  "frames": [
+   "incorporate 甲 into 乙"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "penalize": {
+  "options": [
+   "惩罚、处罚、判罚、使处于不利地位",
+   "谴责、悲悼、哀叹、对…深感遗憾",
+   "区分、区别、差别对待、区别对待",
+   "衬托、阻止、挡开、挫败、贴箔于"
+  ],
+  "kind": "单词",
+  "frames": [
+   "penalize 某人 for doing 某事"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "resplendent": {
+  "options": [
+   "光辉的、华丽的",
+   "谨慎的、小心的",
+   "凶恶的、残暴的",
+   "灵巧的、熟练的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "resplendent in 某种服饰"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "forfeit": {
+  "options": [
+   "丧失、失去",
+   "演绎、推断",
+   "厌恶、憎恨",
+   "超过、胜过"
+  ],
+  "kind": "单词",
+  "frames": [
+   "forfeit the right to do 某事"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "morphology": {
+  "options": [
+   "形态学、构词形态研究",
+   "行话、行业术语、黑话",
+   "思想感情、情操、情绪",
+   "缓刑、试用、试用期"
+  ],
+  "kind": "单词",
+  "frames": [
+   "the morphology of a lesion"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "accrue": {
+  "options": [
+   "逐渐积累、产生利息",
+   "把…强加于、征、处以",
+   "证明合法、整理版面",
+   "把某事正式写入法律"
+  ],
+  "kind": "单词",
+  "frames": [
+   "interest accrues"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "segregate": {
+  "options": [
+   "隔离、分开",
+   "代替、取代",
+   "反对、谴责",
+   "损害、削弱"
+  ],
+  "kind": "单词",
+  "frames": [
+   "segregate 甲 from 乙"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "impenetrable": {
+  "options": [
+   "无法穿透的、难以理解的",
+   "深刻的、敏锐的、锋利的",
+   "冲动的、猛烈的、鲁莽的",
+   "好奇的、好问的、爱打听的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an impenetrable barrier"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "abstention": {
+  "options": [
+   "弃权、节制、戒绝",
+   "财团、联合、合伙",
+   "庇护所、避难之处",
+   "鼓励、激励、动机"
+  ],
+  "kind": "单词",
+  "frames": [
+   "record an abstention"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "deference": {
+  "options": [
+   "顺从、服从",
+   "诚实、正直",
+   "混乱、骚动",
+   "僵局、僵局"
+  ],
+  "kind": "单词",
+  "frames": [
+   "in deference to 某人"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "perturb": {
+  "options": [
+   "使不安、烦扰",
+   "转移、使分心",
+   "种植、培养",
+   "隔离、分开"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be perturbed by 某事"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "precipitate": {
+  "options": [
+   "猛然抛下、突然发生、加速",
+   "假定、要求、视…为理所当然",
+   "唆使、煽动、教唆、怂恿",
+   "合并、汞齐化、调制汞合金"
+  ],
+  "kind": "单词",
+  "frames": [
+   "precipitate a crisis"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "estimate": {
+  "options": [
+   "估计、估量、估价、评价",
+   "平息、减弱、沉淀、坐下",
+   "唆使、煽动、教唆、怂恿",
+   "订阅、订购、申请、预订"
+  ],
+  "kind": "单词",
+  "frames": [
+   "estimate the cost of 某事"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "collaborate": {
+  "options": [
+   "合作、勾结、通敌",
+   "碎裂、瓦解、解体",
+   "增加、提高、扩大",
+   "使无效、使无价值"
+  ],
+  "kind": "单词",
+  "frames": [
+   "collaborate with 某人 on 某事"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "reciprocate": {
+  "options": [
+   "回报、回应、报答",
+   "推翻、不顾、践踏",
+   "调解、斡旋、居中",
+   "预报、预测、预示"
+  ],
+  "kind": "单词",
+  "frames": [
+   "reciprocate 某人的善意"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "infringe": {
+  "options": [
+   "侵犯、侵害、违背、触犯、干涉、干扰",
+   "控制、支配、占优势、在…中占主要地位",
+   "栽种、使嵌入、使插入、使深留脑中",
+   "使年轻、使更新、使恢复精神、使复原"
+  ],
+  "kind": "单词",
+  "frames": [
+   "infringe on 某人的权利"
+  ],
+  "pos": [
+   "v. 动词"
+  ],
+  "grammar": ""
+ },
+ "bear out": {
+  "options": [
+   "证实",
+   "取消",
+   "严厉打击",
+   "不加理会"
+  ],
+  "kind": "PV 短语动词",
+  "frames": [
+   "bear out 某种说法"
+  ],
+  "pos": [
+   "phr. v. PV 短语动词"
+  ],
+  "grammar": "out 是小品词，代词放中间，如 bear it out。这里指证据支持某个判断。"
+ },
+ "inadvertently": {
+  "options": [
+   "无意地",
+   "小瀑布",
+   "附属于",
+   "语义学"
+  ],
+  "kind": "单词",
+  "frames": [
+   "inadvertently reveal 某事"
+  ],
+  "pos": [
+   "adv. 副词"
+  ],
+  "grammar": ""
+ },
+ "complementary": {
+  "options": [
+   "互补的、补充的、补足的",
+   "冲动的、猛烈的、鲁莽的",
+   "著名的、杰出的、辉煌的",
+   "自治的、自主的、自发的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "complementary skills"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "the last straw": {
+  "options": [
+   "压垮人的最后一件事",
+   "最后通牒、最后结论",
+   "(努力)取得、获得",
+   "证明合法、整理版面"
+  ],
+  "kind": "名词习语",
+  "frames": [
+   "某事 be the last straw"
+  ],
+  "pos": [
+   "n. phr. 名词习语"
+  ],
+  "grammar": "the 指那件终于让人忍无可忍的事。关键在于之前已经有许多问题累积。"
+ },
+ "atrocious": {
+  "options": [
+   "凶恶的、残暴的",
+   "谨慎的、小心的",
+   "有力的、有效的",
+   "光辉的、华丽的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "commit atrocious crimes"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "acknowledge": {
+  "options": [
+   "承认、认可",
+   "辨别、区分",
+   "划分、归类",
+   "提取、摘取"
+  ],
+  "kind": "单词",
+  "frames": [
+   "acknowledge that + 从句"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "acquire": {
+  "options": [
+   "获得、习得",
+   "改变、改动",
+   "遇到、遭遇",
+   "解决、消除"
+  ],
+  "kind": "单词",
+  "frames": [
+   "acquire new skills"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "adapt": {
+  "options": [
+   "适应",
+   "转移、改变",
+   "应付、应对",
+   "遵守、遵从"
+  ],
+  "kind": "单词",
+  "frames": [
+   "adapt to doing"
+  ],
+  "pos": [
+   "vi. 不及物动词"
+  ],
+  "grammar": ""
+ },
+ "adjust": {
+  "options": [
+   "调节、调整",
+   "限制、限定",
+   "承认、认可",
+   "辨别、区分"
+  ],
+  "kind": "单词",
+  "frames": [
+   "adjust the height of 某事"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "adopt": {
+  "options": [
+   "采用、采纳、收养",
+   "出现、显露、浮现",
+   "强化、加深、巩固",
+   "演示、证明、表明"
+  ],
+  "kind": "单词",
+  "frames": [
+   "adopt a new approach to 某事"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "alter": {
+  "options": [
+   "改变、改动",
+   "获得、取得",
+   "评估、估算",
+   "加快、促进"
+  ],
+  "kind": "单词",
+  "frames": [
+   "alter the meaning of 某事"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "assess": {
+  "options": [
+   "评估、估算",
+   "分配、拨出",
+   "应付、应对",
+   "维持、支撑"
+  ],
+  "kind": "单词",
+  "frames": [
+   "assess the damage to 某物"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "assume": {
+  "options": [
+   "假定、想当然地认为",
+   "使彻底改变、使转变",
+   "用……代替、替换",
+   "产生、引起、创造"
+  ],
+  "kind": "单词",
+  "frames": [
+   "assume that + 从句"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "associate": {
+  "options": [
+   "联想、把……联系起来",
+   "假定、想当然地认为",
+   "促成、造成、作贡献",
+   "明确说明、具体规定"
+  ],
+  "kind": "单词",
+  "frames": [
+   "associate A with B"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "contribute": {
+  "options": [
+   "促成、造成、作贡献",
+   "经历、经受、接受",
+   "产生、引起、创造",
+   "使彻底改变、使转变"
+  ],
+  "kind": "单词",
+  "frames": [
+   "contribute to 某事"
+  ],
+  "pos": [
+   "vi. 不及物动词"
+  ],
+  "grammar": ""
+ },
+ "comply": {
+  "options": [
+   "遵守、遵从",
+   "转移、改变",
+   "承认、认可",
+   "评价、评估"
+  ],
+  "kind": "单词",
+  "frames": [
+   "comply with regulations"
+  ],
+  "pos": [
+   "vi. 不及物动词"
+  ],
+  "grammar": ""
+ },
+ "convert": {
+  "options": [
+   "转换、改造",
+   "辨别、区分",
+   "应付、应对",
+   "遏制、抑制"
+  ],
+  "kind": "单词",
+  "frames": [
+   "convert A into B"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "decline": {
+  "options": [
+   "下降、减少、衰退",
+   "强化、加深、巩固",
+   "开展、实施、主持",
+   "用……代替、替换"
+  ],
+  "kind": "单词",
+  "frames": [
+   "decline by + 幅度"
+  ],
+  "pos": [
+   "vi. 不及物动词"
+  ],
+  "grammar": ""
+ },
+ "demonstrate": {
+  "options": [
+   "演示、证明、表明",
+   "产生、引起、创造",
+   "采用、采纳、收养",
+   "出现、显露、浮现"
+  ],
+  "kind": "单词",
+  "frames": [
+   "demonstrate how to do 某事"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "detect": {
+  "options": [
+   "察觉、检测出",
+   "加快、促进",
+   "遇到、遭遇",
+   "使融入、整合"
+  ],
+  "kind": "单词",
+  "frames": [
+   "detect a leak"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "dismiss": {
+  "options": [
+   "不予考虑、驳回、解雇",
+   "联想、把……联系起来",
+   "假定、想当然地认为",
+   "促成、造成、作贡献"
+  ],
+  "kind": "单词",
+  "frames": [
+   "dismiss 某事 as + 形容词"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "distinguish": {
+  "options": [
+   "辨别、区分",
+   "解决、消除",
+   "调节、调整",
+   "加快、促进"
+  ],
+  "kind": "单词",
+  "frames": [
+   "distinguish between A and B"
+  ],
+  "pos": [
+   "vi. 不及物动词"
+  ],
+  "grammar": ""
+ },
+ "emerge": {
+  "options": [
+   "出现、显露、浮现",
+   "强化、加深、巩固",
+   "开展、实施、主持",
+   "下降、减少、衰退"
+  ],
+  "kind": "单词",
+  "frames": [
+   "emerge from 某事"
+  ],
+  "pos": [
+   "vi. 不及物动词"
+  ],
+  "grammar": ""
+ },
+ "enforce": {
+  "options": [
+   "强制执行、实施",
+   "积聚、逐渐增多",
+   "演示、证明、表明",
+   "看待、认为、察觉"
+  ],
+  "kind": "单词",
+  "frames": [
+   "enforce a ban on 某事"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "enhance": {
+  "options": [
+   "增强、提升",
+   "辨别、区分",
+   "维持、支撑",
+   "解决、消除"
+  ],
+  "kind": "单词",
+  "frames": [
+   "enhance the flavour of 某事"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "evaluate": {
+  "options": [
+   "评价、评估",
+   "辨别、区分",
+   "扰乱、中断",
+   "加快、促进"
+  ],
+  "kind": "单词",
+  "frames": [
+   "evaluate the effectiveness of 某事"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "generate": {
+  "options": [
+   "产生、引起、创造",
+   "撤回、提取、收回",
+   "保留、保持、留住",
+   "由……组成、包括"
+  ],
+  "kind": "单词",
+  "frames": [
+   "generate interest in 某事"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "indicate": {
+  "options": [
+   "表明、显示、指示",
+   "经历、经受、接受",
+   "出现、显露、浮现",
+   "采用、采纳、收养"
+  ],
+  "kind": "单词",
+  "frames": [
+   "indicate that + 从句"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "obtain": {
+  "options": [
+   "获得、取得",
+   "符合、遵从",
+   "划分、归类",
+   "引用、举出"
+  ],
+  "kind": "单词",
+  "frames": [
+   "obtain permission to do 某事"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "preserve": {
+  "options": [
+   "保护、保留、保存",
+   "强化、加深、巩固",
+   "用……代替、替换",
+   "演示、证明、表明"
+  ],
+  "kind": "单词",
+  "frames": [
+   "preserve the character of 某事"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "propose": {
+  "options": [
+   "提议、提出",
+   "承认、认可",
+   "解决、消除",
+   "相符、对应"
+  ],
+  "kind": "单词",
+  "frames": [
+   "propose doing"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "regulate": {
+  "options": [
+   "管理、管制、调节",
+   "开展、实施、主持",
+   "演示、证明、表明",
+   "下降、减少、衰退"
+  ],
+  "kind": "单词",
+  "frames": [
+   "regulate the sale of 某事"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "shift": {
+  "options": [
+   "转移、改变",
+   "评价、评估",
+   "遏制、抑制",
+   "引发、触发"
+  ],
+  "kind": "单词",
+  "frames": [
+   "shift the focus from A to B"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "specify": {
+  "options": [
+   "明确说明、具体规定",
+   "采用、采纳、收养",
+   "假定、想当然地认为",
+   "开展、实施、主持"
+  ],
+  "kind": "单词",
+  "frames": [
+   "specify how many + 名词 + …"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "tackle": {
+  "options": [
+   "着手处理、应对",
+   "演示、证明、表明",
+   "强化、加深、巩固",
+   "使融入、整合"
+  ],
+  "kind": "单词",
+  "frames": [
+   "tackle the problem of 某事"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "transform": {
+  "options": [
+   "使彻底改变、使转变",
+   "强化、加深、巩固",
+   "撤回、提取、收回",
+   "刺激、促进、激发"
+  ],
+  "kind": "单词",
+  "frames": [
+   "transform A into B"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "vary": {
+  "options": [
+   "有差异、变化",
+   "使融入、整合",
+   "察觉、检测出",
+   "强制执行、实施"
+  ],
+  "kind": "单词",
+  "frames": [
+   "vary from place to place"
+  ],
+  "pos": [
+   "vi. 不及物动词"
+  ],
+  "grammar": ""
+ },
+ "withdraw": {
+  "options": [
+   "撤回、提取、收回",
+   "管理、管制、调节",
+   "刺激、促进、激发",
+   "产生、引起、创造"
+  ],
+  "kind": "单词",
+  "frames": [
+   "withdraw an application"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "yield": {
+  "options": [
+   "产生、带来、出产",
+   "演示、证明、表明",
+   "由……组成、包括",
+   "采用、采纳、收养"
+  ],
+  "kind": "单词",
+  "frames": [
+   "yield results"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "retain": {
+  "options": [
+   "保留、保持、留住",
+   "用……代替、替换",
+   "出现、显露、浮现",
+   "强化、加深、巩固"
+  ],
+  "kind": "单词",
+  "frames": [
+   "retain its shape"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "resolve": {
+  "options": [
+   "解决、消除",
+   "调节、调整",
+   "澄清、阐明",
+   "引发、触发"
+  ],
+  "kind": "单词",
+  "frames": [
+   "resolve a dispute"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "pose": {
+  "options": [
+   "造成、提出",
+   "主张、认为",
+   "评估、估算",
+   "相符、对应"
+  ],
+  "kind": "单词",
+  "frames": [
+   "pose a threat to 某事"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "derive": {
+  "options": [
+   "获得、得到",
+   "提议、提出",
+   "评价、评估",
+   "遵守、遵从"
+  ],
+  "kind": "单词",
+  "frames": [
+   "derive pleasure from doing"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "sustain": {
+  "options": [
+   "维持、支撑",
+   "评价、评估",
+   "辨别、区分",
+   "扰乱、中断"
+  ],
+  "kind": "单词",
+  "frames": [
+   "sustain interest in 某事"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "allocate": {
+  "options": [
+   "分配、拨出",
+   "符合、遵从",
+   "转换、改造",
+   "应付、应对"
+  ],
+  "kind": "单词",
+  "frames": [
+   "allocate 资源 to 某人或某事"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "expose": {
+  "options": [
+   "使接触、使暴露、揭露",
+   "明确说明、具体规定",
+   "不予考虑、驳回、解雇",
+   "假定、想当然地认为"
+  ],
+  "kind": "单词",
+  "frames": [
+   "expose 某人 to 某事"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "encounter": {
+  "options": [
+   "遇到、遭遇",
+   "转移、改变",
+   "获得、取得",
+   "澄清、阐明"
+  ],
+  "kind": "单词",
+  "frames": [
+   "encounter difficulties in doing"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "attribute": {
+  "options": [
+   "把……归因于、认为……出自",
+   "不予考虑、驳回、解雇",
+   "使接触、使暴露、揭露",
+   "使彻底改变、使转变"
+  ],
+  "kind": "单词",
+  "frames": [
+   "attribute A to B"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "accelerate": {
+  "options": [
+   "加快、促进",
+   "转移、改变",
+   "遏制、抑制",
+   "缓解、减轻"
+  ],
+  "kind": "单词",
+  "frames": [
+   "accelerate the transition to 某事"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "accumulate": {
+  "options": [
+   "积聚、逐渐增多",
+   "着手处理、应对",
+   "强制执行、实施",
+   "用……代替、替换"
+  ],
+  "kind": "单词",
+  "frames": [
+   "accumulate over time"
+  ],
+  "pos": [
+   "vi. 不及物动词"
+  ],
+  "grammar": ""
+ },
+ "alleviate": {
+  "options": [
+   "缓解、减轻",
+   "提取、摘取",
+   "披露、透露",
+   "提议、提出"
+  ],
+  "kind": "单词",
+  "frames": [
+   "alleviate pressure on 某事"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "cite": {
+  "options": [
+   "引用、举出",
+   "造成、提出",
+   "符合、遵从",
+   "遏制、抑制"
+  ],
+  "kind": "单词",
+  "frames": [
+   "cite 某事 as evidence of 某事"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "clarify": {
+  "options": [
+   "澄清、阐明",
+   "遇到、遭遇",
+   "评价、评估",
+   "转换、改造"
+  ],
+  "kind": "单词",
+  "frames": [
+   "clarify whether + 从句"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "classify": {
+  "options": [
+   "划分、归类",
+   "引用、举出",
+   "遇到、遭遇",
+   "增强、提升"
+  ],
+  "kind": "单词",
+  "frames": [
+   "classify A as B"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "comprise": {
+  "options": [
+   "由……组成、包括",
+   "保留、保持、留住",
+   "产生、带来、出产",
+   "采用、采纳、收养"
+  ],
+  "kind": "单词",
+  "frames": [
+   "comprise three sections"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "concede": {
+  "options": [
+   "承认、让步",
+   "主张、认为",
+   "辨别、区分",
+   "提议、提出"
+  ],
+  "kind": "单词",
+  "frames": [
+   "concede that + 从句"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "conduct": {
+  "options": [
+   "开展、实施、主持",
+   "用……代替、替换",
+   "撤回、提取、收回",
+   "产生、带来、出产"
+  ],
+  "kind": "单词",
+  "frames": [
+   "conduct an inquiry into 某事"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "conform": {
+  "options": [
+   "符合、遵从",
+   "加快、促进",
+   "造成、提出",
+   "解决、消除"
+  ],
+  "kind": "单词",
+  "frames": [
+   "conform to standards"
+  ],
+  "pos": [
+   "vi. 不及物动词"
+  ],
+  "grammar": ""
+ },
+ "contend": {
+  "options": [
+   "主张、认为",
+   "转移、改变",
+   "辨别、区分",
+   "承认、认可"
+  ],
+  "kind": "单词",
+  "frames": [
+   "contend that + 从句"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "cope": {
+  "options": [
+   "应付、应对",
+   "解决、消除",
+   "澄清、阐明",
+   "获得、习得"
+  ],
+  "kind": "单词",
+  "frames": [
+   "cope with demand"
+  ],
+  "pos": [
+   "vi. 不及物动词"
+  ],
+  "grammar": ""
+ },
+ "correspond": {
+  "options": [
+   "相符、对应",
+   "应付、应对",
+   "加快、促进",
+   "造成、提出"
+  ],
+  "kind": "单词",
+  "frames": [
+   "correspond to 某事"
+  ],
+  "pos": [
+   "vi. 不及物动词"
+  ],
+  "grammar": ""
+ },
+ "curb": {
+  "options": [
+   "遏制、抑制",
+   "转换、改造",
+   "承认、认可",
+   "符合、遵从"
+  ],
+  "kind": "单词",
+  "frames": [
+   "curb the spread of 某事"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "disclose": {
+  "options": [
+   "披露、透露",
+   "转移、改变",
+   "维持、支撑",
+   "澄清、阐明"
+  ],
+  "kind": "单词",
+  "frames": [
+   "disclose 某事 to 某人"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "disrupt": {
+  "options": [
+   "扰乱、中断",
+   "澄清、阐明",
+   "披露、透露",
+   "主张、认为"
+  ],
+  "kind": "单词",
+  "frames": [
+   "disrupt the supply of 某事"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "extract": {
+  "options": [
+   "提取、摘取",
+   "遵守、遵从",
+   "限制、限定",
+   "相符、对应"
+  ],
+  "kind": "单词",
+  "frames": [
+   "extract A from B"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "implement": {
+  "options": [
+   "实施、执行",
+   "限制、限定",
+   "分配、拨出",
+   "评价、评估"
+  ],
+  "kind": "单词",
+  "frames": [
+   "implement a policy"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "integrate": {
+  "options": [
+   "使融入、整合",
+   "遇到、遭遇",
+   "转移、改变",
+   "划分、归类"
+  ],
+  "kind": "单词",
+  "frames": [
+   "integrate A into B"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "negotiate": {
+  "options": [
+   "协商达成、谈妥",
+   "坚持、持续存在",
+   "由……组成、包括",
+   "强制执行、实施"
+  ],
+  "kind": "单词",
+  "frames": [
+   "negotiate a deal with 某人"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "perceive": {
+  "options": [
+   "看待、认为、察觉",
+   "开展、实施、主持",
+   "采用、采纳、收养",
+   "强化、加深、巩固"
+  ],
+  "kind": "单词",
+  "frames": [
+   "perceive A as B"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "persist": {
+  "options": [
+   "坚持、持续存在",
+   "积聚、逐渐增多",
+   "协商达成、谈妥",
+   "强制执行、实施"
+  ],
+  "kind": "单词",
+  "frames": [
+   "persist in doing"
+  ],
+  "pos": [
+   "vi. 不及物动词"
+  ],
+  "grammar": ""
+ },
+ "reinforce": {
+  "options": [
+   "强化、加深、巩固",
+   "演示、证明、表明",
+   "刺激、促进、激发",
+   "撤回、提取、收回"
+  ],
+  "kind": "单词",
+  "frames": [
+   "reinforce the belief that + 从句"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "restrict": {
+  "options": [
+   "限制、限定",
+   "造成、提出",
+   "主张、认为",
+   "遵守、遵从"
+  ],
+  "kind": "单词",
+  "frames": [
+   "restrict access to 某物 to 某类人"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "stimulate": {
+  "options": [
+   "刺激、促进、激发",
+   "撤回、提取、收回",
+   "表明、显示、指示",
+   "管理、管制、调节"
+  ],
+  "kind": "单词",
+  "frames": [
+   "stimulate demand for 某事"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "substitute": {
+  "options": [
+   "用……代替、替换",
+   "开展、实施、主持",
+   "撤回、提取、收回",
+   "下降、减少、衰退"
+  ],
+  "kind": "单词",
+  "frames": [
+   "substitute A for B"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "trigger": {
+  "options": [
+   "引发、触发",
+   "造成、提出",
+   "转换、改造",
+   "遵守、遵从"
+  ],
+  "kind": "单词",
+  "frames": [
+   "trigger a wave of 某事"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "undergo": {
+  "options": [
+   "经历、经受、接受",
+   "刺激、促进、激发",
+   "保护、保留、保存",
+   "出现、显露、浮现"
+  ],
+  "kind": "单词",
+  "frames": [
+   "undergo a major transformation"
+  ],
+  "pos": [
+   "vt. 及物动词"
+  ],
+  "grammar": ""
+ },
+ "priority": {
+  "options": [
+   "优先事项、优先权",
+   "机构、制度、习俗",
+   "程序、步骤、手续",
+   "接触、暴露、曝光"
+  ],
+  "kind": "单词",
+  "frames": [
+   "make 某事 a priority"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "consequence": {
+  "options": [
+   "后果、结果",
+   "依赖、依靠",
+   "视角、观点",
+   "障碍、屏障"
+  ],
+  "kind": "单词",
+  "frames": [
+   "as a consequence of 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "proportion": {
+  "options": [
+   "比例、部分",
+   "框架、体系",
+   "标准、准则",
+   "短缺、不足"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a large proportion of 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "consumption": {
+  "options": [
+   "消耗量、消费、摄入量",
+   "创新、新方法、新发明",
+   "干预、介入、干预措施",
+   "资格、学历、资质证明"
+  ],
+  "kind": "单词",
+  "frames": [
+   "reduce energy consumption"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "capacity": {
+  "options": [
+   "容量、最大生产能力、能力",
+   "大宗商品、商品、宝贵之物",
+   "消耗量、消费、摄入量",
+   "干预、介入、干预措施"
+  ],
+  "kind": "单词",
+  "frames": [
+   "operate at full capacity"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "shortage": {
+  "options": [
+   "短缺、不足",
+   "障碍、阻碍",
+   "前提、假定",
+   "视角、观点"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a shortage of 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "alternative": {
+  "options": [
+   "替代品、替代方案",
+   "领域、范围、域名",
+   "福祉、福利、救济",
+   "过渡、转变、转型"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an alternative to 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "revenue": {
+  "options": [
+   "营业收入、财政收入",
+   "假设、想当然的看法",
+   "门槛、临界值、起点",
+   "课程体系、全部课程"
+  ],
+  "kind": "单词",
+  "frames": [
+   "generate revenue"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "sector": {
+  "options": [
+   "行业、经济部门、领域",
+   "现象、非凡的人或事物",
+   "干预、介入、干预措施",
+   "创新、新方法、新发明"
+  ],
+  "kind": "单词",
+  "frames": [
+   "work in the private sector"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "distribution": {
+  "options": [
+   "分配、分布、分发",
+   "赤字、缺口、不足",
+   "强调、重视、重点",
+   "情况、情形、境况"
+  ],
+  "kind": "单词",
+  "frames": [
+   "the distribution of 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "perspective": {
+  "options": [
+   "视角、观点",
+   "指标、迹象",
+   "联盟、同盟",
+   "偏见、成见"
+  ],
+  "kind": "单词",
+  "frames": [
+   "from 某人的 perspective"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "infrastructure": {
+  "options": [
+   "基础设施",
+   "通货膨胀",
+   "短缺、不足",
+   "争议、论战"
+  ],
+  "kind": "单词",
+  "frames": [
+   "invest in infrastructure"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "procedure": {
+  "options": [
+   "程序、步骤、手续",
+   "过渡、转变、转型",
+   "领域、范围、域名",
+   "经济衰退、萧条期"
+  ],
+  "kind": "单词",
+  "frames": [
+   "follow the correct procedure"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "welfare": {
+  "options": [
+   "福祉、福利、救济",
+   "替代品、替代方案",
+   "强调、重视、重点",
+   "习得、获得、收购"
+  ],
+  "kind": "单词",
+  "frames": [
+   "protect the welfare of 某人"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "outcome": {
+  "options": [
+   "结果、结局",
+   "标准、准则",
+   "依赖、依靠",
+   "短缺、不足"
+  ],
+  "kind": "单词",
+  "frames": [
+   "the outcome of 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "framework": {
+  "options": [
+   "框架、体系",
+   "成瘾、沉溺",
+   "依赖、依靠",
+   "偏见、成见"
+  ],
+  "kind": "单词",
+  "frames": [
+   "provide a framework for doing"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "barrier": {
+  "options": [
+   "障碍、屏障",
+   "后果、结果",
+   "偏见、成见",
+   "义务、责任"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a barrier to doing"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "acquisition": {
+  "options": [
+   "习得、获得、收购",
+   "优先事项、优先权",
+   "程序、步骤、手续",
+   "公平、公正、股权"
+  ],
+  "kind": "单词",
+  "frames": [
+   "the acquisition of 某种知识或技能"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "addiction": {
+  "options": [
+   "成瘾、沉溺",
+   "短缺、不足",
+   "比例、部分",
+   "障碍、屏障"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an addiction to 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "alliance": {
+  "options": [
+   "联盟、同盟",
+   "偏见、成见",
+   "成瘾、沉溺",
+   "障碍、阻碍"
+  ],
+  "kind": "单词",
+  "frames": [
+   "form an alliance with 某人"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "assumption": {
+  "options": [
+   "假设、想当然的看法",
+   "门槛、临界值、起点",
+   "盈余、过剩、剩余量",
+   "福祉、福利、救济"
+  ],
+  "kind": "单词",
+  "frames": [
+   "on the assumption that + 从句"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "circumstance": {
+  "options": [
+   "情况、情形、境况",
+   "提供、供应、条款",
+   "公平、公正、股权",
+   "生产率、工作效率"
+  ],
+  "kind": "单词",
+  "frames": [
+   "under certain circumstances"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "collaboration": {
+  "options": [
+   "协作、合作成果",
+   "读写能力、素养",
+   "分配、分布、分发",
+   "赤字、缺口、不足"
+  ],
+  "kind": "单词",
+  "frames": [
+   "in collaboration with 某人"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "commodity": {
+  "options": [
+   "大宗商品、商品、宝贵之物",
+   "容量、最大生产能力、能力",
+   "干预、介入、干预措施",
+   "消耗量、消费、摄入量"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a precious commodity"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "compensation": {
+  "options": [
+   "赔偿、补偿、报酬",
+   "迁移、移居、迁徙",
+   "程序、步骤、手续",
+   "范围、余地、机会"
+  ],
+  "kind": "单词",
+  "frames": [
+   "claim compensation for 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "compliance": {
+  "options": [
+   "遵守、合规",
+   "标准、准则",
+   "框架、体系",
+   "义务、责任"
+  ],
+  "kind": "单词",
+  "frames": [
+   "ensure compliance with 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "controversy": {
+  "options": [
+   "争议、论战",
+   "结果、结局",
+   "干旱、旱灾",
+   "比例、部分"
+  ],
+  "kind": "单词",
+  "frames": [
+   "spark controversy over 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "criterion": {
+  "options": [
+   "标准、准则",
+   "比例、部分",
+   "联盟、同盟",
+   "前提、假定"
+  ],
+  "kind": "单词",
+  "frames": [
+   "meet the criteria for 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "curriculum": {
+  "options": [
+   "课程体系、全部课程",
+   "盈余、过剩、剩余量",
+   "营业收入、财政收入",
+   "认可、表彰、识别"
+  ],
+  "kind": "单词",
+  "frames": [
+   "incorporate 某事 into the curriculum"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "deficit": {
+  "options": [
+   "赤字、缺口、不足",
+   "赔偿、补偿、报酬",
+   "经济衰退、萧条期",
+   "公平、公正、股权"
+  ],
+  "kind": "单词",
+  "frames": [
+   "run a budget deficit"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "diversity": {
+  "options": [
+   "多样性、差异性",
+   "偏好、优先选择",
+   "协作、合作成果",
+   "洞见、深入了解"
+  ],
+  "kind": "单词",
+  "frames": [
+   "reflect the diversity of 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "domain": {
+  "options": [
+   "领域、范围、域名",
+   "机构、制度、习俗",
+   "提供、供应、条款",
+   "情况、情形、境况"
+  ],
+  "kind": "单词",
+  "frames": [
+   "the exclusive domain of 某人"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "drought": {
+  "options": [
+   "干旱、旱灾",
+   "比例、部分",
+   "义务、责任",
+   "结果、结局"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a prolonged drought"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "emphasis": {
+  "options": [
+   "强调、重视、重点",
+   "分配、分布、分发",
+   "接触、暴露、曝光",
+   "程序、步骤、手续"
+  ],
+  "kind": "单词",
+  "frames": [
+   "place emphasis on doing"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "equity": {
+  "options": [
+   "公平、公正、股权",
+   "习得、获得、收购",
+   "强调、重视、重点",
+   "优先事项、优先权"
+  ],
+  "kind": "单词",
+  "frames": [
+   "promote equity in 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "expenditure": {
+  "options": [
+   "支出、开支、耗费",
+   "强调、重视、重点",
+   "习得、获得、收购",
+   "接触、暴露、曝光"
+  ],
+  "kind": "单词",
+  "frames": [
+   "public expenditure on 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "expertise": {
+  "options": [
+   "专业知识、专长",
+   "洞见、深入了解",
+   "协作、合作成果",
+   "读写能力、素养"
+  ],
+  "kind": "单词",
+  "frames": [
+   "draw on 某人的 expertise"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "exposure": {
+  "options": [
+   "接触、暴露、曝光",
+   "迁移、移居、迁徙",
+   "福祉、福利、救济",
+   "提供、供应、条款"
+  ],
+  "kind": "单词",
+  "frames": [
+   "prolonged exposure to 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "inflation": {
+  "options": [
+   "通货膨胀",
+   "基础设施",
+   "争议、论战",
+   "成瘾、沉溺"
+  ],
+  "kind": "单词",
+  "frames": [
+   "keep pace with inflation"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "insight": {
+  "options": [
+   "洞见、深入了解",
+   "赤字、缺口、不足",
+   "经济衰退、萧条期",
+   "福祉、福利、救济"
+  ],
+  "kind": "单词",
+  "frames": [
+   "provide insight into 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "institution": {
+  "options": [
+   "机构、制度、习俗",
+   "接触、暴露、曝光",
+   "差异、变化、变体",
+   "替代品、替代方案"
+  ],
+  "kind": "单词",
+  "frames": [
+   "financial institutions"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "intervention": {
+  "options": [
+   "干预、介入、干预措施",
+   "紧张局势、矛盾、张力",
+   "垄断、独占、垄断企业",
+   "处罚、罚金、不利后果"
+  ],
+  "kind": "单词",
+  "frames": [
+   "government intervention in 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "likelihood": {
+  "options": [
+   "可能性、概率",
+   "短缺、不足",
+   "结果、结局",
+   "框架、体系"
+  ],
+  "kind": "单词",
+  "frames": [
+   "increase the likelihood of doing"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "literacy": {
+  "options": [
+   "读写能力、素养",
+   "多样性、差异性",
+   "自主权、自治权",
+   "洞见、深入了解"
+  ],
+  "kind": "单词",
+  "frames": [
+   "improve digital literacy"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "migration": {
+  "options": [
+   "迁移、移居、迁徙",
+   "过渡、转变、转型",
+   "强调、重视、重点",
+   "提供、供应、条款"
+  ],
+  "kind": "单词",
+  "frames": [
+   "migration from A to B"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "monopoly": {
+  "options": [
+   "垄断、独占、垄断企业",
+   "紧张局势、矛盾、张力",
+   "创新、新方法、新发明",
+   "潜在影响、含意、暗示"
+  ],
+  "kind": "单词",
+  "frames": [
+   "have a monopoly on 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "obligation": {
+  "options": [
+   "义务、责任",
+   "标准、准则",
+   "依赖、依靠",
+   "视角、观点"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be under no obligation to do 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "obstacle": {
+  "options": [
+   "障碍、阻碍",
+   "争议、论战",
+   "前提、假定",
+   "成瘾、沉溺"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a major obstacle to 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "penalty": {
+  "options": [
+   "处罚、罚金、不利后果",
+   "干预、介入、干预措施",
+   "创新、新方法、新发明",
+   "消耗量、消费、摄入量"
+  ],
+  "kind": "单词",
+  "frames": [
+   "face penalties for doing"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "phenomenon": {
+  "options": [
+   "现象、非凡的人或事物",
+   "潜在影响、含意、暗示",
+   "消耗量、消费、摄入量",
+   "垄断、独占、垄断企业"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a widespread phenomenon"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "premise": {
+  "options": [
+   "前提、假定",
+   "义务、责任",
+   "后果、结果",
+   "干旱、旱灾"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be based on the premise that + 从句"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "productivity": {
+  "options": [
+   "生产率、工作效率",
+   "情况、情形、境况",
+   "程序、步骤、手续",
+   "过渡、转变、转型"
+  ],
+  "kind": "单词",
+  "frames": [
+   "boost productivity"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "provision": {
+  "options": [
+   "提供、供应、条款",
+   "生产率、工作效率",
+   "接触、暴露、曝光",
+   "范围、余地、机会"
+  ],
+  "kind": "单词",
+  "frames": [
+   "the provision of 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "qualification": {
+  "options": [
+   "资格、学历、资质证明",
+   "紧张局势、矛盾、张力",
+   "行业、经济部门、领域",
+   "垄断、独占、垄断企业"
+  ],
+  "kind": "单词",
+  "frames": [
+   "gain a qualification in 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "recession": {
+  "options": [
+   "经济衰退、萧条期",
+   "提供、供应、条款",
+   "情况、情形、境况",
+   "分配、分布、分发"
+  ],
+  "kind": "单词",
+  "frames": [
+   "slip into recession"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "recognition": {
+  "options": [
+   "认可、表彰、识别",
+   "提供、供应、条款",
+   "优先事项、优先权",
+   "分配、分布、分发"
+  ],
+  "kind": "单词",
+  "frames": [
+   "in recognition of 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "reliance": {
+  "options": [
+   "依赖、依靠",
+   "前提、假定",
+   "视角、观点",
+   "比例、部分"
+  ],
+  "kind": "单词",
+  "frames": [
+   "reduce reliance on 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "scope": {
+  "options": [
+   "范围、余地、机会",
+   "情况、情形、境况",
+   "分配、分布、分发",
+   "习得、获得、收购"
+  ],
+  "kind": "单词",
+  "frames": [
+   "scope for improvement"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "surplus": {
+  "options": [
+   "盈余、过剩、剩余量",
+   "门槛、临界值、起点",
+   "过渡、转变、转型",
+   "紧张局势、矛盾、张力"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a surplus of 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "tension": {
+  "options": [
+   "紧张局势、矛盾、张力",
+   "垄断、独占、垄断企业",
+   "资格、学历、资质证明",
+   "行业、经济部门、领域"
+  ],
+  "kind": "单词",
+  "frames": [
+   "the tension between A and B"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "threshold": {
+  "options": [
+   "门槛、临界值、起点",
+   "盈余、过剩、剩余量",
+   "假设、想当然的看法",
+   "创新、新方法、新发明"
+  ],
+  "kind": "单词",
+  "frames": [
+   "fall below a threshold"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "transition": {
+  "options": [
+   "过渡、转变、转型",
+   "习得、获得、收购",
+   "机构、制度、习俗",
+   "替代品、替代方案"
+  ],
+  "kind": "单词",
+  "frames": [
+   "make the transition from A to B"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "unemployment": {
+  "options": [
+   "失业、失业状况",
+   "洞见、深入了解",
+   "协作、合作成果",
+   "多样性、差异性"
+  ],
+  "kind": "单词",
+  "frames": [
+   "long-term unemployment"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "variation": {
+  "options": [
+   "差异、变化、变体",
+   "分配、分布、分发",
+   "生产率、工作效率",
+   "过渡、转变、转型"
+  ],
+  "kind": "单词",
+  "frames": [
+   "regional variation in 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "autonomy": {
+  "options": [
+   "自主权、自治权",
+   "偏好、优先选择",
+   "读写能力、素养",
+   "习得、获得、收购"
+  ],
+  "kind": "单词",
+  "frames": [
+   "give 某人 greater autonomy over 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "innovation": {
+  "options": [
+   "创新、新方法、新发明",
+   "资格、学历、资质证明",
+   "紧张局势、矛盾、张力",
+   "行业、经济部门、领域"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an innovation in 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "preference": {
+  "options": [
+   "偏好、优先选择",
+   "协作、合作成果",
+   "自主权、自治权",
+   "读写能力、素养"
+  ],
+  "kind": "单词",
+  "frames": [
+   "show a preference for A over B"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "implication": {
+  "options": [
+   "潜在影响、含意、暗示",
+   "干预、介入、干预措施",
+   "行业、经济部门、领域",
+   "现象、非凡的人或事物"
+  ],
+  "kind": "单词",
+  "frames": [
+   "have implications for 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "indicator": {
+  "options": [
+   "指标、迹象",
+   "标准、准则",
+   "遵守、合规",
+   "后果、结果"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a reliable indicator of 某事"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "prejudice": {
+  "options": [
+   "偏见、成见",
+   "障碍、阻碍",
+   "短缺、不足",
+   "指标、迹象"
+  ],
+  "kind": "单词",
+  "frames": [
+   "prejudice against 某人"
+  ],
+  "pos": [
+   "n. 名词"
+  ],
+  "grammar": ""
+ },
+ "significant": {
+  "options": [
+   "显著的、重要的",
+   "理性的、合理的",
+   "相等的、相当的",
+   "稀缺的、不足的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a significant increase in 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "efficient": {
+  "options": [
+   "效率高的、节约资源的",
+   "认知的、与思维有关的",
+   "伦理上的、合乎道德的",
+   "剧烈的、大刀阔斧的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an efficient way to do 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "appropriate": {
+  "options": [
+   "适合的、得体的",
+   "抵制的、耐受的",
+   "相互的、共同的",
+   "微小的、边缘的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be appropriate for 某人或某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "sufficient": {
+  "options": [
+   "足够的、充分的",
+   "理性的、合理的",
+   "任意的、武断的",
+   "全面的、详尽的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be sufficient to do 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "considerable": {
+  "options": [
+   "相当大的、相当多的",
+   "明确说出的、直白的",
+   "剧烈的、大刀阔斧的",
+   "可信的、有说服力的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a considerable amount of 某物"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "beneficial": {
+  "options": [
+   "有益的、有利的",
+   "适合的、得体的",
+   "稀缺的、不足的",
+   "相等的、相当的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be beneficial to 某人或某物"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "widespread": {
+  "options": [
+   "普遍的、分布广的",
+   "明显的、表面上的",
+   "密集的、强度大的",
+   "系统的、有条理的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "widespread concern about 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "distinct": {
+  "options": [
+   "不同的、清晰的、明显的",
+   "易受伤害的、易受影响的",
+   "占主导地位的、占优势的",
+   "细微的、微妙的、巧妙的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be distinct from 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "comprehensive": {
+  "options": [
+   "全面的、详尽的",
+   "足够的、充分的",
+   "有益的、有利的",
+   "抵制的、耐受的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a comprehensive review of 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "apparent": {
+  "options": [
+   "明显的、表面上的",
+   "密集的、强度大的",
+   "不情愿的、勉强的",
+   "剧烈的、大刀阔斧的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "It became apparent that + 从句"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "adequate": {
+  "options": [
+   "足够的、符合需要的",
+   "有效的、站得住脚的",
+   "有望成为的、潜在的",
+   "相当大的、相当多的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be adequate for 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "whereas": {
+  "options": [
+   "而、然而",
+   "除非、如果不",
+   "以便、为了",
+   "一旦、刚一"
+  ],
+  "kind": "单词",
+  "frames": [
+   "主句 + whereas + 从句"
+  ],
+  "pos": [
+   "conj. 连词"
+  ],
+  "grammar": ""
+ },
+ "nevertheless": {
+  "options": [
+   "尽管如此、仍然",
+   "因此、从而",
+   "同样地、照样",
+   "事先、预先"
+  ],
+  "kind": "单词",
+  "frames": [
+   "Nevertheless, + 完整句"
+  ],
+  "pos": [
+   "adv. 副词"
+  ],
+  "grammar": ""
+ },
+ "consequently": {
+  "options": [
+   "因此、结果",
+   "与此同时、同时",
+   "尤其、特别是",
+   "据推测、大概"
+  ],
+  "kind": "单词",
+  "frames": [
+   "Consequently, + 完整句"
+  ],
+  "pos": [
+   "adv. 副词"
+  ],
+  "grammar": ""
+ },
+ "inherent": {
+  "options": [
+   "固有的、内在的",
+   "相互的、共同的",
+   "有益的、有利的",
+   "理性的、合理的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be inherent in 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "eligible": {
+  "options": [
+   "符合条件的、有资格的",
+   "认知的、与思维有关的",
+   "有特色的、容易辨认的",
+   "细微的、微妙的、巧妙的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be eligible for 某物"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "feasible": {
+  "options": [
+   "可行的、办得到的",
+   "明显的、表面上的",
+   "故意的、深思熟虑的",
+   "普遍的、分布广的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "It is feasible to do 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "compatible": {
+  "options": [
+   "兼容的、能共存的",
+   "密集的、强度大的",
+   "抽象的、理论上的",
+   "可比较的、相近的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be compatible with 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "credible": {
+  "options": [
+   "可信的、有说服力的",
+   "明确说出的、直白的",
+   "足够的、符合需要的",
+   "有望成为的、潜在的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a credible explanation for 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "cognitive": {
+  "options": [
+   "认知的、与思维有关的",
+   "有特色的、容易辨认的",
+   "效率高的、节约资源的",
+   "明确说出的、直白的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "cognitive skills"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "ethical": {
+  "options": [
+   "伦理上的、合乎道德的",
+   "符合条件的、有资格的",
+   "效率高的、节约资源的",
+   "长期存在的、慢性的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "raise ethical concerns"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "substantial": {
+  "options": [
+   "大量的、可观的、实质性的",
+   "基于观察或实验的、实证的",
+   "占主导地位的、占优势的",
+   "显著的、杰出的、醒目的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a substantial reduction in 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "subtle": {
+  "options": [
+   "细微的、微妙的、巧妙的",
+   "占主导地位的、占优势的",
+   "不同的、清晰的、明显的",
+   "主观的、受个人感受影响的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a subtle difference between 两者"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "scarce": {
+  "options": [
+   "稀缺的、不足的",
+   "显著的、重要的",
+   "适合的、得体的",
+   "足够的、充分的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "become scarce"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "prevalent": {
+  "options": [
+   "普遍存在的、盛行的",
+   "有效的、站得住脚的",
+   "明显的、表面上的",
+   "兼容的、能共存的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be prevalent among 某类人"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "robust": {
+  "options": [
+   "强健的、稳健的、经得起检验的",
+   "不可或缺的、构成整体所必需的",
+   "精密的、复杂巧妙的、老练的",
+   "伦理上的、合乎道德的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be robust to 某种变化"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "vulnerable": {
+  "options": [
+   "易受伤害的、易受影响的",
+   "占主导地位的、占优势的",
+   "细微的、微妙的、巧妙的",
+   "严重的、急性的、敏锐的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be vulnerable to 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "sophisticated": {
+  "options": [
+   "精密的、复杂巧妙的、老练的",
+   "大量的、可观的、实质性的",
+   "易受伤害的、易受影响的",
+   "强健的、稳健的、经得起检验的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a sophisticated system for doing 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "arbitrary": {
+  "options": [
+   "任意的、武断的",
+   "显著的、重要的",
+   "足够的、充分的",
+   "理性的、合理的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an arbitrary limit on 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "prior": {
+  "options": [
+   "先前的、事先的",
+   "显著的、重要的",
+   "适合的、得体的",
+   "固有的、内在的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "without prior notice"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "conventional": {
+  "options": [
+   "传统的、惯常的",
+   "有益的、有利的",
+   "相等的、相当的",
+   "相互的、共同的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a conventional approach to 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "controversial": {
+  "options": [
+   "有争议的",
+   "深远的、深刻的",
+   "先前的、事先的",
+   "微小的、边缘的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a controversial decision to do 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "dominant": {
+  "options": [
+   "占主导地位的、占优势的",
+   "显著的、杰出的、醒目的",
+   "不同的、清晰的、明显的",
+   "易受伤害的、易受影响的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "play a dominant role in 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "explicit": {
+  "options": [
+   "明确说出的、直白的",
+   "相当大的、相当多的",
+   "足够的、符合需要的",
+   "有效的、站得住脚的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "give explicit instructions on 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "implicit": {
+  "options": [
+   "含蓄的、隐含的",
+   "显著的、重要的",
+   "深远的、深刻的",
+   "理性的、合理的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be implicit in 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "equivalent": {
+  "options": [
+   "相等的、相当的",
+   "显著的、重要的",
+   "相互的、共同的",
+   "抵制的、耐受的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be equivalent to 某物"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "extensive": {
+  "options": [
+   "广泛的、大规模的",
+   "系统的、有条理的",
+   "可比较的、相近的",
+   "普遍的、分布广的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "conduct extensive research on 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "marginal": {
+  "options": [
+   "微小的、边缘的",
+   "足够的、充分的",
+   "初步的、预备的",
+   "传统的、惯常的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a marginal improvement in 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "preliminary": {
+  "options": [
+   "初步的、预备的",
+   "抵制的、耐受的",
+   "先前的、事先的",
+   "传统的、惯常的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "preliminary findings"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "profound": {
+  "options": [
+   "深远的、深刻的",
+   "初步的、预备的",
+   "有益的、有利的",
+   "显著的、重要的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "have a profound effect on 某人或某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "prominent": {
+  "options": [
+   "显著的、杰出的、醒目的",
+   "易受伤害的、易受影响的",
+   "基于观察或实验的、实证的",
+   "严重的、急性的、敏锐的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "in a prominent position"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "rational": {
+  "options": [
+   "理性的、合理的",
+   "固有的、内在的",
+   "相等的、相当的",
+   "含蓄的、隐含的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a rational basis for 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "reluctant": {
+  "options": [
+   "不情愿的、勉强的",
+   "系统的、有条理的",
+   "明显的、表面上的",
+   "可比较的、相近的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be reluctant to do 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "resistant": {
+  "options": [
+   "抵制的、耐受的",
+   "全面的、详尽的",
+   "足够的、充分的",
+   "初步的、预备的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be resistant to 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "subjective": {
+  "options": [
+   "主观的、受个人感受影响的",
+   "基于观察或实验的、实证的",
+   "细微的、微妙的、巧妙的",
+   "显著的、杰出的、醒目的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a subjective assessment of 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "systematic": {
+  "options": [
+   "系统的、有条理的",
+   "密集的、强度大的",
+   "可行的、办得到的",
+   "可比较的、相近的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a systematic approach to 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "valid": {
+  "options": [
+   "有效的、站得住脚的",
+   "伦理上的、合乎道德的",
+   "剧烈的、大刀阔斧的",
+   "长期存在的、慢性的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a valid reason for doing 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "intensive": {
+  "options": [
+   "密集的、强度大的",
+   "不情愿的、勉强的",
+   "兼容的、能共存的",
+   "相互的、共同的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an intensive course in 某学科"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "distinctive": {
+  "options": [
+   "有特色的、容易辨认的",
+   "认知的、与思维有关的",
+   "符合条件的、有资格的",
+   "伦理上的、合乎道德的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a distinctive feature of 某物"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "empirical": {
+  "options": [
+   "基于观察或实验的、实证的",
+   "主观的、受个人感受影响的",
+   "显著的、杰出的、醒目的",
+   "占主导地位的、占优势的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "empirical support for 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "integral": {
+  "options": [
+   "不可或缺的、构成整体所必需的",
+   "强健的、稳健的、经得起检验的",
+   "主观的、受个人感受影响的",
+   "精密的、复杂巧妙的、老练的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an integral part of 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "comparable": {
+  "options": [
+   "可比较的、相近的",
+   "可行的、办得到的",
+   "抽象的、理论上的",
+   "密集的、强度大的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "be comparable to 某物"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "chronic": {
+  "options": [
+   "长期存在的、慢性的",
+   "明确说出的、直白的",
+   "剧烈的、大刀阔斧的",
+   "认知的、与思维有关的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a chronic shortage of 某物"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "drastic": {
+  "options": [
+   "剧烈的、大刀阔斧的",
+   "明确说出的、直白的",
+   "故意的、深思熟虑的",
+   "有望成为的、潜在的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "take drastic measures to do 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "deliberate": {
+  "options": [
+   "故意的、深思熟虑的",
+   "有效的、站得住脚的",
+   "可信的、有说服力的",
+   "相当大的、相当多的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "a deliberate attempt to do 某事"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "acute": {
+  "options": [
+   "严重的、急性的、敏锐的",
+   "易受伤害的、易受影响的",
+   "认知的、与思维有关的",
+   "细微的、微妙的、巧妙的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an acute shortage of 某物"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "prospective": {
+  "options": [
+   "有望成为的、潜在的",
+   "可信的、有说服力的",
+   "剧烈的、大刀阔斧的",
+   "有效的、站得住脚的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "prospective students"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "abstract": {
+  "options": [
+   "抽象的、理论上的",
+   "兼容的、能共存的",
+   "普遍的、分布广的",
+   "不情愿的、勉强的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "an abstract concept"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ },
+ "mutual": {
+  "options": [
+   "相互的、共同的",
+   "微小的、边缘的",
+   "先前的、事先的",
+   "理性的、合理的"
+  ],
+  "kind": "单词",
+  "frames": [
+   "by mutual agreement"
+  ],
+  "pos": [
+   "adj. 形容词"
+  ],
+  "grammar": ""
+ }
+}
